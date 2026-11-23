@@ -34,7 +34,7 @@ integration-hub: `ComposeMappingHandler`, `ComposeWarningCodes`, `MappingConflic
 ## Resultado / impacto
 O Hub não grava mais mapping com perda de campo. Integração já gravada com um desses conflitos vai pedir correção do campo no próximo salvar, o que é esperado.
 
-Depende do portal: hoje o BFF repassa só o `error` do 422 e descarta `target` e `conflicts`. Sem o MR do portal da MW-93308 (!539), o usuário fica com o toast genérico de falha ao salvar, sem saber qual campo corrigir. O portal vai usar o `conflicts[]` pra marcar os campos inline.
+O portal entrou em 2026-11-23 com a [MW-93308](../2026-11-23_MW-93308_problemas-mapeamento-no-campo/README.md) (!539): o BFF repassa `target` e `conflicts`, e os campos afetados aparecem em vermelho no próprio campo.
 
 ## Imagens
 Sem prints.
