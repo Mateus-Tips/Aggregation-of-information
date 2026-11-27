@@ -40,7 +40,7 @@ integration-hub: `Domain/Messages/PendingExecutionMessage`, `Domain/Enums/Messag
 ## Resultado / impacto
 O contrato da fila `pending.executions` fica fechado e testado antes de alguém publicar. O contrato completo está comentado no [PD-93825](https://me.pro.mercadoe.rocks/pd-93825).
 
-Ainda ninguém publica nem consome essa mensagem. O Router passa a usar o `ForEvent` no próximo MR do PD-104683. O `correlationId` ficou de fora e está anotado no PD-93825 pra voltar.
+O Router passou a publicar com o `ForEvent` na [PD-104944](../2026-11-26_PD-104944_router-publica-pending-executions/README.md) (!327). O `correlationId` ficou de fora e está anotado no PD-93825 pra voltar.
 
 ## Imagens
 Sem prints (back).
