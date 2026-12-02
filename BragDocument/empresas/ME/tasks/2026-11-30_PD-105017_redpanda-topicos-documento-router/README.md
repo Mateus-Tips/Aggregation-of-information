@@ -32,7 +32,7 @@ devops/helm/data/redpanda: `users.yaml`
 ## Resultado / impacto
 O Router tem permissão de leitura nos tópicos de documento.
 
-Próximo passo: o Helm do partner-portal ([PD-105018](https://me.pro.mercadoe.rocks/pd-105018)) liga os consumers. Antes disso, este MR precisa de sync no ArgoCD.
+Os consumers foram ligados no Helm do partner-portal na [PD-105018](../2026-12-01_PD-105018_router-liga-topicos-documento/README.md) (!77).
 
 ## Imagens
 Sem prints (infra).
