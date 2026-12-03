@@ -35,7 +35,7 @@ Os 3 CRITICAL que sobraram ficam pras próximas etapas da PD-105342:
 - `tar` 6, que só tem correção no major 7, e o Nuxt 2 prende na 6;
 - `form-data` 2.3.3, que vem do `@cypress/request` e é só de dev.
 
-As próximas etapas são `resolutions` no mesmo major e, depois, axios e o módulo de observabilidade.
+A segunda etapa, com `resolutions` no mesmo major, entrou na [PD-105346](../2026-12-03_PD-105346_resolutions-vulnerabilidades-hipster/README.md). Depois vêm axios e o módulo de observabilidade.
 
 ## Imagens
 Sem prints (sem mudança visual).
