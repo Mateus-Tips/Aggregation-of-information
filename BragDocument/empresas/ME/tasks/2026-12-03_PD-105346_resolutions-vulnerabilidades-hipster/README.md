@@ -4,7 +4,7 @@ ticket: PD-105346
 ticket_url: https://me.pro.mercadoe.rocks/pd-105346
 mr:
   - https://gitlab.miisy.me/identity/meweb/me-sso-hipster/-/merge_requests/79
-projeto: Login Hipster
+projeto: SSO Hipster
 tipo: tech-debt
 camada: [front]
 ---

@@ -4,7 +4,7 @@ ticket: PD-105399
 ticket_url: https://me.pro.mercadoe.rocks/pd-105399
 mr:
   - https://gitlab.miisy.me/identity/meweb/me-sso-hipster/-/merge_requests/81
-projeto: Login Hipster
+projeto: SSO Hipster
 tipo: testes
 camada: [front]
 ---

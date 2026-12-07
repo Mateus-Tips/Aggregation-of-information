@@ -4,7 +4,7 @@ ticket: TASK-81929
 ticket_url: https://me.pro.mercadoe.rocks/task-81929
 mr:
   - https://gitlab.miisy.me/identity/meweb/me-sso-hipster/-/merge_requests/76
-projeto: Login Hipster
+projeto: SSO Hipster
 tipo: tech-debt
 camada: [front]
 ---
