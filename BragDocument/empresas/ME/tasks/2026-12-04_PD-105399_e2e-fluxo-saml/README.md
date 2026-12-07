@@ -44,7 +44,7 @@ Rodando local, `yarn test:e2e` passou 16 testes, o Jest 40/40, e o `yarn eslint`
 
 Pra conferir que os testes pegam erro de verdade, troquei por um instante o `ProviderType`, o id do `PUT` e o nome do arquivo. Os cenários correspondentes falharam.
 
-**Bug encontrado:** depois do upload do XML, o formulário volta sozinho pra opção URL. O watcher profundo de `saml` recarrega o modelo a partir da store e o tipo volta a ser `Url`. Com a URL vazia, o salvar fica barrado. O cenário ficou com `test.fail()`: quando o bug for corrigido, o Playwright acusa e basta tirar a marcação. A correção precisa de um card próprio.
+**Bug encontrado:** depois do upload do XML, o formulário volta sozinho pra opção URL. O watcher profundo de `saml` recarrega o modelo a partir da store e o tipo volta a ser `Url`. Com a URL vazia, o salvar fica barrado. O cenário ficou com `test.fail()`: quando o bug for corrigido, o Playwright acusa e basta tirar a marcação. A correção entrou na [PD-105438](../2026-12-07_PD-105438_saml-mantem-dados-upload/README.md).
 
 ## Imagens
 Sem prints (no front, só atributos `data-cy`).
