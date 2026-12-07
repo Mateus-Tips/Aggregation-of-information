@@ -21,6 +21,7 @@
 7. Tasks relacionadas (mesma história, MR que depende de outro): link relativo entre os READMEs. Se uma task antiga dizia "falta X" e X entrou, atualizar a linha dela.
 8. Commitar e dar push no `main`: `docs: register <TICKET> task` (ou `tasks` com vários tickets).
 9. Responder com o que foi registrado e quantas tasks estão pendentes pro próximo consolidado.
+10. Conferir `pendencias.md`: se o MR resolve uma linha, apagar a linha. MR não mergeado ou decisão em aberto entra lá.
 
 ## Estrutura
 
