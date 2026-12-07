@@ -15,3 +15,15 @@
 | `_templates/` | Moldes de task e consolidado |
 
 Datas sempre `YYYY-MM-DD` para ordenar certo.
+
+## Projeto por repo
+
+O campo `projeto` da task sai do repo do MR. Repo fora desta tabela: perguntar antes de registrar e incluir aqui.
+
+| Repo (GitLab) | Projeto |
+|---------------|---------|
+| `partner-ecosystem/partner-portal`, `partner-ecosystem/integration-hub`, `meweb/api/graphql-gateway`, `devops/helm/plataforma/partner-portal`, `devops/helm/data/redpanda` | Partner Portal (iPaaS) |
+| `identity/meweb/me-login-hipster` | Login Hipster |
+| `identity/meweb/me-sso-hipster` | SSO Hipster |
+| `identity/me-identity` | ME Identity |
+| `observability/dashboards` | projeto do sistema que o dashboard acompanha |
