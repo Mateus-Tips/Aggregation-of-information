@@ -43,4 +43,5 @@ O campo `projeto` da task sai do repo do MR. Repo fora desta tabela: perguntar a
 | `identity/meweb/me-login-hipster` | Login Hipster |
 | `identity/meweb/me-sso-hipster` | SSO Hipster |
 | `identity/me-identity` | ME Identity |
+| `meweb/package/aspnet-extensions/me-aspnet-extensions`, `jenkins-group/shared-libraries`, `meweb/api/supplier-catalogs-api`, `me-dev-portal/developer-portal` | Plataforma / Dev Portal |
 | `observability/dashboards` | projeto do sistema que o dashboard acompanha |

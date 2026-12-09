@@ -38,7 +38,7 @@ integration-hub: manifest, `InboundOperation`, `ExecuteFlowHandler`, `DocumentTy
 ## Resultado / impacto
 Fornecedor consegue integrar o catálogo de preço pelo hub, com o comprador definido no fluxo. A permissão do par cliente/fornecedor fica com a API (403 quando a flag do vínculo não está ligada).
 
-Ainda falta o spec da V2 no devspace: o pipeline só publica o Swagger da V1, então o `/contract` do `price-catalog` (campos da tela de mapeamento) responde 422. A execução não depende do spec. O front do campo Client ID vai na PD-105231.
+Faltava o spec da V2 no devspace: o pipeline só publicava o Swagger da V1, então o `/contract` do `price-catalog` (campos da tela de mapeamento) respondia 422. A execução não depende do spec. A publicação por versão entrou na [PD-105645](../2026-12-08_PD-105645_swagger-por-versao-build/README.md), [PD-105646](../2026-12-08_PD-105646_pipeline-publica-swagger-versoes/README.md) e [PD-105647](../2026-12-08_PD-105647_supplier-catalogs-spec-v2/README.md). O front do campo Client ID entrou na [PD-105231](../2026-12-08_PD-105231_client-id-configuracao-fluxo/README.md).
 
 ## Imagens
 Sem prints (back).
