@@ -23,6 +23,14 @@
 9. Responder com o que foi registrado e quantas tasks estão pendentes pro próximo consolidado.
 10. Conferir `pendencias.md`: se o MR resolve uma linha, apagar a linha. MR não mergeado ou decisão em aberto entra lá.
 
+## Texto da daily (quando pedir)
+
+1. Levantar os MRs: abas do GitLab no Chrome e `glab api --hostname gitlab.miisy.me "merge_requests?scope=created_by_me&state=all&updated_after=<ontem>"`. MR de outra pessoa não entra (no máximo "revisando X").
+2. Conferir o estado na hora (merge, aprovação, thread aberta, pipeline). Não citar pipeline rodando nem bloqueio que não é do dev.
+3. Blocos: o que entrou ontem, esperando review, aberto hoje (Draft), pendente. Uma ou duas frases por item com o que muda, sem lista de arquivo.
+4. Texto curto pra falar em voz alta. Detalhe técnico fica no brag.
+5. Registrar no brag o que mergeou e atualizar `pendencias.md` junto.
+
 ## Estrutura
 
 | Pasta | Conteúdo |
