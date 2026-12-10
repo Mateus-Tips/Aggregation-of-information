@@ -37,6 +37,7 @@
 |-------|----------|
 | `tasks/` | Uma pasta por task concluída (descrição completa + imagens) |
 | `reviews/` | Uma pasta por review (consolidado apresentado) |
+| `metricas/` | MRs por mês (ME Pro + tasks) |
 | `_templates/` | Moldes de task e consolidado |
 
 Datas sempre `YYYY-MM-DD` para ordenar certo.
