@@ -32,7 +32,7 @@ supplier-catalogs-api: `Directory.Packages.props`, `Jenkinsfile`, `tests/Applica
 ## Resultado / impacto
 No build local, o `swagger.json` saiu com os 16 paths da V1, idêntico ao da 10.16.7, e o `swagger-v2.json` só com o bulk V2, título "Supplier Catalogs API (v2)". O `dotnet test` passou 341 testes.
 
-Em 2026-12-09 a URL `developer.me.com.br/openapi/me-integration-supplier-catalogs-api-v2.json` ainda respondia 404. O guia da V2 no developer portal (PD-105232, developer-portal !92) espera esse spec pra mergear.
+O spec ficou disponível em `developer.me.com.br/openapi/me-integration-supplier-catalogs-api-v2.json`. Com ele, entraram o guia da V2 no developer portal ([PD-105232](../2026-12-09_PD-105232_guia-v2-bulk-catalogo/README.md)) e o `price-catalog` do hub lendo da V2 ([PD-105230](../2026-12-07_PD-105230_price-catalog-fornecedor/README.md), !359).
 
 ## Imagens
 Sem prints (back).
