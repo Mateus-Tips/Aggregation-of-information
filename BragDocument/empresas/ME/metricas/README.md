@@ -28,4 +28,6 @@ Atualizado em 2026-12-10. Lista completa em [`mrs.csv`](mrs.csv).
 - Sem duplicar: o mesmo MR aparece em vários cards e conta uma vez, pela URL.
 - Coluna `fonte` do CSV: `mepro`, `brag` ou `mepro+brag`.
 
-Limites: MR de card que não está comigo como responsável fica fora. A coleta no ME Pro teve partes copiadas à mão, então pode faltar até 5 MRs.
+Limites: MR de card que não está comigo como responsável fica fora.
+
+Conferência (2026-12-10): 115 cards relidos no ME Pro (os 100 suspeitos da primeira coleta + 15 aleatórios), 127 MRs. Nenhum faltando, data e estado batem. CSV sem duplicado e com todos os MRs das duas fontes.
