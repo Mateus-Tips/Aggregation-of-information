@@ -13,6 +13,8 @@ const meta = Object.fromEntries(cards.map(([key, status, titulo]) => [key, { key
 
 const COLUNAS = ['Backlog', 'Subi (Draft)', 'Pendente review', 'Pendente merge', 'Pendente teste']
 const BACKLOG = ['Backlog', 'Tarefas pendentes', 'Selected for Development', 'Refinement', 'In Development']
+// Preparação para QA em diante já saiu da minha mão: não aparece.
+const SAIU = ['Preparação para QA', 'Preparação para STG', 'Preparation For Production']
 const col = Object.fromEntries(COLUNAS.map((c) => [c, []]))
 const comMr = new Set()
 
@@ -24,13 +26,13 @@ for (const mr of glab('merge_requests?scope=created_by_me&state=opened&per_page=
   col[c].push({
     key: key || mr.references.full,
     titulo: meta[key]?.titulo || mr.title,
-    sub: `${mr.references.full} · ${aprov} aprov.`,
+    sub: `${aprov} aprov. · ${mr.references.full}`,
     url: mr.web_url,
   })
 }
 
 for (const card of Object.values(meta)) {
-  if (comMr.has(card.key)) continue
+  if (comMr.has(card.key) || SAIU.includes(card.status)) continue
   const c = BACKLOG.includes(card.status) ? 'Backlog' : 'Pendente teste'
   col[c].push({ ...card, sub: card.status, url: `https://me.pro.mercadoe.rocks/${card.key.toLowerCase()}` })
 }
@@ -46,11 +48,11 @@ small{color:var(--mut)}input{padding:6px 10px;border-radius:6px;border:1px solid
 main{display:grid;grid-template-columns:repeat(5,minmax(220px,1fr));gap:12px;overflow-x:auto}
 section{background:var(--col);border-radius:8px;padding:8px}h2{font-size:13px;margin:4px 4px 8px;text-transform:uppercase}
 a{display:block;background:var(--card);border-radius:6px;padding:8px;margin-bottom:6px;color:inherit;text-decoration:none}
-a:hover{outline:2px solid var(--ac)}b{color:var(--ac);font-size:12px}span{display:block;margin:2px 0;overflow-wrap:anywhere}
+a:hover{outline:2px solid var(--ac)}span{display:block;font-weight:600;overflow-wrap:anywhere}small{display:block}i{display:block;margin-top:4px;font:10px monospace;color:var(--mut);opacity:.7}
 </style><header><h1>Painel</h1><input id="q" placeholder="filtrar" oninput="f(this.value)">
 <small>MRs: ${new Date().toLocaleString('pt-BR')} · ME Pro: ${esc(atualizado)}</small></header><main>
 ${COLUNAS.map((c) => `<section><h2>${esc(c)} (${col[c].length})</h2>${col[c]
-  .map((i) => `<a href="${esc(i.url)}" target="_blank"><b>${esc(i.key)}</b><span>${esc(i.titulo)}</span><small>${esc(i.sub)}</small></a>`)
+  .map((i) => `<a href="${esc(i.url)}" target="_blank"><span>${esc(i.titulo)}</span><small>${esc(i.sub)}</small><i>${esc(i.key)}</i></a>`)
   .join('')}</section>`).join('')}
 </main><script>function f(q){q=q.toLowerCase();document.querySelectorAll('main a').forEach(a=>a.hidden=!a.textContent.toLowerCase().includes(q))}</script></html>`
 
