@@ -9,7 +9,7 @@ const glab = (path) =>
 const ticketDe = (s) => (s.match(/\b(?:PD|PF|CP|PI|TASK)-\d+/) || [])[0]
 
 const { atualizado, cards } = JSON.parse(readFileSync(new URL('mepro.json', dir), 'utf8'))
-const meta = Object.fromEntries(cards.map(([key, status, titulo]) => [key, { key, status, titulo }]))
+const meta = Object.fromEntries(cards.map(([key, status, titulo, criado]) => [key, { key, status, titulo, criado }]))
 
 const ETAPAS = [
   { nome: 'Backlog', cor: 'backlog', vazio: 'Nada parado no backlog.' },
@@ -18,7 +18,6 @@ const ETAPAS = [
   { nome: 'Pendente merge', cor: 'merge', vazio: 'Nada aprovado esperando merge.' },
   { nome: 'Pendente teste', cor: 'teste', vazio: 'Nada mergeado esperando teste.' },
 ]
-// Ordem dentro do backlog: o que já está andando primeiro.
 const BACKLOG = ['In Development', 'Selected for Development', 'Refinement', 'Tarefas pendentes', 'Backlog']
 // Preparação para QA em diante já saiu da minha mão: não aparece.
 const SAIU = ['Preparação para QA', 'Preparação para STG', 'Preparation For Production']
@@ -34,6 +33,7 @@ for (const mr of glab('merge_requests?scope=created_by_me&state=opened&per_page=
     titulo: meta[key]?.titulo || mr.title.replace(/^ME\.PRO \S+ - /, ''),
     status: `${aprov} de 2 aprovações`,
     onde: mr.references.full.split('/').pop(),
+    criado: meta[key]?.criado || mr.created_at.slice(0, 10),
     url: mr.web_url,
   })
 }
@@ -42,7 +42,7 @@ for (const card of Object.values(meta)) {
   if (comMr.has(card.key) || SAIU.includes(card.status)) continue
   col[BACKLOG.includes(card.status) ? 0 : 4].push({ ...card, url: `https://me.pro.mercadoe.rocks/${card.key.toLowerCase()}` })
 }
-col[0].sort((a, b) => BACKLOG.indexOf(a.status) - BACKLOG.indexOf(b.status))
+for (const c of col) c.sort((a, b) => b.criado.localeCompare(a.criado))
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (ch) => `&#${ch.charCodeAt(0)};`)
 // "[SSO Hipster] B4 - E2E..." vira frente "SSO Hipster" + título "B4 - E2E...".
@@ -50,10 +50,24 @@ const partes = (t) => { const m = t.match(/^\[([^\]]+)\]\s*(.*)$/); return m ? [
 const agora = new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })
 const [a, m, d] = atualizado.split('-')
 
+const MES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro']
+const MES3 = MES.map((m) => m.slice(0, 3))
+const dia = (iso) => `${+iso.slice(8, 10)} ${MES3[iso.slice(5, 7) - 1]}`
+// Cards já vêm do mais novo pro mais antigo; abre um grupo a cada mês de criação.
+const lista = (itens) => {
+  let mes = ''
+  return itens.map((i) => {
+    const m = i.criado.slice(0, 7)
+    const cab = m !== mes ? `<li class="mes">${MES[m.slice(5) - 1]} ${m.slice(0, 4)}</li>` : ''
+    mes = m
+    return cab + card(i)
+  }).join('')
+}
+
 const card = (i) => {
   const [frente, titulo] = partes(i.titulo)
   return `<li><a href="${esc(i.url)}" target="_blank" rel="noopener">
-${frente ? `<span class="frente">${esc(frente)}</span>` : ''}<span class="titulo">${esc(titulo)}</span>
+<span class="topo-card"><span class="frente">${esc(frente)}</span><time datetime="${i.criado}">${dia(i.criado)}</time></span><span class="titulo">${esc(titulo)}</span>
 <span class="pe"><span class="status">${esc(i.status)}${i.onde ? ` em ${esc(i.onde)}` : ''}</span><span class="id">${esc(i.key)}</span></span></a></li>`
 }
 
@@ -95,7 +109,12 @@ section h2{margin:0 0 10px;font-size:15px;font-weight:700;padding-bottom:8px;bor
 ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 a{display:grid;gap:4px;padding:12px 12px 10px;border-radius:10px;background:var(--folha);border:1px solid var(--linha);color:inherit;text-decoration:none}
 a:hover{border-color:var(--c)}
-.frente{font-size:12px;font-weight:600;color:var(--c)}
+.topo-card{display:flex;justify-content:space-between;gap:8px;font-size:12px}
+.frente{font-weight:600;color:var(--c)}
+time{flex:none;color:var(--apagado);font-variant-numeric:tabular-nums}
+.mes{display:flex;align-items:center;gap:8px;margin:6px 2px 0;font-size:12px;color:var(--apagado)}
+.mes:first-child{margin-top:0}
+.mes::after{content:"";flex:1;height:1px;background:var(--linha)}
 .titulo{font-weight:600;overflow-wrap:anywhere}
 .pe{display:flex;justify-content:space-between;gap:8px;margin-top:4px;font-size:12.5px;color:var(--apagado)}
 .status{overflow-wrap:anywhere}
@@ -114,9 +133,9 @@ a:hover{border-color:var(--c)}
 <ol class="esteira" aria-label="Quantos cards em cada etapa">
 ${ETAPAS.map((e, n) => `<li style="--c:var(--${e.cor})"><b class="${col[n].length ? '' : 'zero'}">${col[n].length}</b><span>${esc(e.nome)}</span></li>`).join('')}
 </ol><main>
-${ETAPAS.map((e, n) => `<section style="--c:var(--${e.cor})"><h2>${esc(e.nome)}</h2>${col[n].length ? `<ul>${col[n].map(card).join('')}</ul>` : `<p class="vazio">${esc(e.vazio)}</p>`}</section>`).join('')}
+${ETAPAS.map((e, n) => `<section style="--c:var(--${e.cor})"><h2>${esc(e.nome)}</h2>${col[n].length ? `<ul>${lista(col[n])}</ul>` : `<p class="vazio">${esc(e.vazio)}</p>`}</section>`).join('')}
 </main>
-<script>function f(q){q=q.toLowerCase();document.querySelectorAll('main li').forEach(li=>li.hidden=!li.textContent.toLowerCase().includes(q))}</script></html>`
+<script>function f(q){q=q.toLowerCase();document.querySelectorAll('main li:not(.mes)').forEach(li=>li.hidden=!li.textContent.toLowerCase().includes(q));document.querySelectorAll('main li.mes').forEach(m=>{let n=m.nextElementSibling,v=false;while(n&&!n.classList.contains('mes')){v=v||!n.hidden;n=n.nextElementSibling}m.hidden=!v})}</script></html>`
 
 writeFileSync(new URL('index.html', dir), html)
 console.log(ETAPAS.map((e, n) => `${e.nome}: ${col[n].length}`).join(' | '))
