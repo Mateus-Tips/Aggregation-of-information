@@ -11,51 +11,112 @@ const ticketDe = (s) => (s.match(/\b(?:PD|PF|CP|PI|TASK)-\d+/) || [])[0]
 const { atualizado, cards } = JSON.parse(readFileSync(new URL('mepro.json', dir), 'utf8'))
 const meta = Object.fromEntries(cards.map(([key, status, titulo]) => [key, { key, status, titulo }]))
 
-const COLUNAS = ['Backlog', 'Subi (Draft)', 'Pendente review', 'Pendente merge', 'Pendente teste']
-const COR = ['#78716c', '#a855f7', '#f59e0b', '#3b82f6', '#22c55e']
-const BACKLOG = ['Backlog', 'Tarefas pendentes', 'Selected for Development', 'Refinement', 'In Development']
+const ETAPAS = [
+  { nome: 'Backlog', cor: 'backlog', vazio: 'Nada parado no backlog.' },
+  { nome: 'Subi (draft)', cor: 'draft', vazio: 'Nenhum MR em draft.' },
+  { nome: 'Pendente review', cor: 'review', vazio: 'Ninguém te devendo review.' },
+  { nome: 'Pendente merge', cor: 'merge', vazio: 'Nada aprovado esperando merge.' },
+  { nome: 'Pendente teste', cor: 'teste', vazio: 'Nada mergeado esperando teste.' },
+]
+// Ordem dentro do backlog: o que já está andando primeiro.
+const BACKLOG = ['In Development', 'Selected for Development', 'Refinement', 'Tarefas pendentes', 'Backlog']
 // Preparação para QA em diante já saiu da minha mão: não aparece.
 const SAIU = ['Preparação para QA', 'Preparação para STG', 'Preparation For Production']
-const col = Object.fromEntries(COLUNAS.map((c) => [c, []]))
+const col = ETAPAS.map(() => [])
 const comMr = new Set()
 
 for (const mr of glab('merge_requests?scope=created_by_me&state=opened&per_page=100')) {
   const aprov = glab(`projects/${mr.project_id}/merge_requests/${mr.iid}/approvals`).approved_by.length
   const key = ticketDe(mr.title)
   if (key) comMr.add(key)
-  const c = mr.draft ? 'Subi (Draft)' : aprov >= 2 ? 'Pendente merge' : 'Pendente review'
-  col[c].push({
+  col[mr.draft ? 1 : aprov >= 2 ? 3 : 2].push({
     key: key || mr.references.full,
-    titulo: meta[key]?.titulo || mr.title,
-    sub: `${aprov} aprov. · ${mr.references.full}`,
+    titulo: meta[key]?.titulo || mr.title.replace(/^ME\.PRO \S+ - /, ''),
+    status: `${aprov} de 2 aprovações`,
+    onde: mr.references.full.split('/').pop(),
     url: mr.web_url,
   })
 }
 
 for (const card of Object.values(meta)) {
   if (comMr.has(card.key) || SAIU.includes(card.status)) continue
-  const c = BACKLOG.includes(card.status) ? 'Backlog' : 'Pendente teste'
-  col[c].push({ ...card, sub: card.status, url: `https://me.pro.mercadoe.rocks/${card.key.toLowerCase()}` })
+  col[BACKLOG.includes(card.status) ? 0 : 4].push({ ...card, url: `https://me.pro.mercadoe.rocks/${card.key.toLowerCase()}` })
 }
+col[0].sort((a, b) => BACKLOG.indexOf(a.status) - BACKLOG.indexOf(b.status))
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (ch) => `&#${ch.charCodeAt(0)};`)
+// "[SSO Hipster] B4 - E2E..." vira frente "SSO Hipster" + título "B4 - E2E...".
+const partes = (t) => { const m = t.match(/^\[([^\]]+)\]\s*(.*)$/); return m ? [m[1], m[2]] : ['', t] }
+const agora = new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })
+const [a, m, d] = atualizado.split('-')
+
+const card = (i) => {
+  const [frente, titulo] = partes(i.titulo)
+  return `<li><a href="${esc(i.url)}" target="_blank" rel="noopener">
+${frente ? `<span class="frente">${esc(frente)}</span>` : ''}<span class="titulo">${esc(titulo)}</span>
+<span class="pe"><span class="status">${esc(i.status)}${i.onde ? ` em ${esc(i.onde)}` : ''}</span><span class="id">${esc(i.key)}</span></span></a></li>`
+}
+
 const html = `<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Painel</title><style>
-:root{--bg:#f5f5f4;--col:#e7e5e4;--card:#fff;--tx:#1c1917;--mut:#78716c;--ac:#2563eb}
-@media (prefers-color-scheme:dark){:root{--bg:#1c1917;--col:#292524;--card:#44403c;--tx:#f5f5f4;--mut:#a8a29e;--ac:#60a5fa}}
-body{margin:0;padding:16px;background:var(--bg);color:var(--tx);font:14px system-ui,sans-serif}
-header{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}h1{font-size:18px;margin:0 0 12px}
-small{color:var(--mut)}input{padding:6px 10px;border-radius:6px;border:1px solid var(--mut);background:var(--card);color:var(--tx)}
-main{display:grid;grid-template-columns:repeat(5,minmax(220px,1fr));gap:12px;overflow-x:auto}
-section{background:var(--col);border-radius:8px;padding:8px;border-top:4px solid var(--c)}h2{font-size:13px;margin:4px 4px 8px;text-transform:uppercase;color:var(--c)}
-a{display:block;background:var(--card);border-left:4px solid var(--c);border-radius:6px;padding:8px;margin-bottom:6px;color:inherit;text-decoration:none}
-a:hover{outline:2px solid var(--c)}span{display:block;font-weight:600;overflow-wrap:anywhere}small{display:block}i{display:block;margin-top:4px;font:10px monospace;color:var(--mut);opacity:.7}
-</style><header><h1>Painel</h1><input id="q" placeholder="filtrar" oninput="f(this.value)">
-<small>MRs: ${new Date().toLocaleString('pt-BR')} · ME Pro: ${esc(atualizado)}</small></header><main>
-${COLUNAS.map((c, n) => `<section style="--c:${COR[n]}"><h2>${esc(c)} (${col[c].length})</h2>${col[c]
-  .map((i) => `<a href="${esc(i.url)}" target="_blank"><span>${esc(i.titulo)}</span><small>${esc(i.sub)}</small><i>${esc(i.key)}</i></a>`)
-  .join('')}</section>`).join('')}
-</main><script>function f(q){q=q.toLowerCase();document.querySelectorAll('main a').forEach(a=>a.hidden=!a.textContent.toLowerCase().includes(q))}</script></html>`
+<title>Painel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --chao:#E9EDF2;--folha:#FFFFFF;--tinta:#18202E;--apagado:#5F6B7E;--linha:#D3DAE4;
+  --backlog:#7D8899;--draft:#7A63E6;--review:#C98A0B;--merge:#2B66E0;--teste:#0F9A85;
+}
+@media (prefers-color-scheme:dark){:root{
+  --chao:#141922;--folha:#1E2531;--tinta:#E6EAF0;--apagado:#8C97A8;--linha:#2C3545;
+  --backlog:#8E99AA;--draft:#A595FF;--review:#F2B33D;--merge:#6A9BFF;--teste:#35C9AE;
+}}
+*{box-sizing:border-box}
+body{margin:0;padding:24px 16px 48px;background:var(--chao);color:var(--tinta);
+  font:15px/1.4 Archivo,system-ui,sans-serif;font-variation-settings:"wdth" 100}
+.topo{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;max-width:1500px;margin:0 auto 20px}
+h1{margin:0;font-size:34px;line-height:1;font-weight:800;font-variation-settings:"wdth" 125;letter-spacing:-.01em}
+.quando{margin:6px 0 0;color:var(--apagado);font-size:13px}
+input{font:inherit;width:min(320px,100%);padding:9px 12px;border:1px solid var(--linha);border-radius:10px;background:var(--folha);color:var(--tinta)}
+input:focus-visible,a:focus-visible{outline:2px solid var(--merge);outline-offset:2px}
+
+/* A esteira: as etapas em sequência, com a contagem grande. */
+.esteira{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;max-width:1500px;margin:0 auto 18px;list-style:none;padding:0}
+.esteira li{position:relative}
+.esteira li::before{content:"";position:absolute;left:0;right:-16px;top:50px;height:3px;background:var(--c);opacity:.35}
+.esteira li:last-child::before{right:0}
+.esteira li::after{content:"";position:absolute;left:0;top:44px;width:15px;height:15px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px var(--chao)}
+.esteira b{display:block;font-size:44px;line-height:44px;font-weight:700;font-variation-settings:"wdth" 62;color:var(--c);font-variant-numeric:tabular-nums}
+.esteira b.zero{opacity:.35}
+.esteira span{display:block;margin-top:24px;font-size:15px;font-weight:700}
+
+main{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;max-width:1500px;margin:0 auto;align-items:start}
+section h2{margin:0 0 10px;font-size:15px;font-weight:700;padding-bottom:8px;border-bottom:3px solid var(--c)}
+@media (min-width:901px){section h2{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);margin:0;padding:0;border:0}}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+a{display:grid;gap:4px;padding:12px 12px 10px;border-radius:10px;background:var(--folha);border:1px solid var(--linha);color:inherit;text-decoration:none}
+a:hover{border-color:var(--c)}
+.frente{font-size:12px;font-weight:600;color:var(--c)}
+.titulo{font-weight:600;overflow-wrap:anywhere}
+.pe{display:flex;justify-content:space-between;gap:8px;margin-top:4px;font-size:12.5px;color:var(--apagado)}
+.status{overflow-wrap:anywhere}
+.id{flex:none;font-size:11px;opacity:.7;font-variant-numeric:tabular-nums}
+.vazio{margin:0;padding:14px 12px;border:1px dashed var(--linha);border-radius:10px;color:var(--apagado);font-size:13px}
+[hidden]{display:none!important}
+
+@media (max-width:900px){
+  .esteira{grid-template-columns:repeat(5,minmax(0,1fr))}.esteira b{font-size:32px}.esteira span{font-size:11.5px}
+  main{grid-template-columns:1fr;gap:28px}
+}
+</style>
+<header class="topo"><div><h1>Painel</h1>
+<p class="quando">MRs lidos às ${agora}. Cards do ME Pro de ${d}/${m}/${a}.</p></div>
+<input id="q" type="search" placeholder="Filtrar por nome, frente ou ID" aria-label="Filtrar cards" oninput="f(this.value)"></header>
+<ol class="esteira" aria-label="Quantos cards em cada etapa">
+${ETAPAS.map((e, n) => `<li style="--c:var(--${e.cor})"><b class="${col[n].length ? '' : 'zero'}">${col[n].length}</b><span>${esc(e.nome)}</span></li>`).join('')}
+</ol><main>
+${ETAPAS.map((e, n) => `<section style="--c:var(--${e.cor})"><h2>${esc(e.nome)}</h2>${col[n].length ? `<ul>${col[n].map(card).join('')}</ul>` : `<p class="vazio">${esc(e.vazio)}</p>`}</section>`).join('')}
+</main>
+<script>function f(q){q=q.toLowerCase();document.querySelectorAll('main li').forEach(li=>li.hidden=!li.textContent.toLowerCase().includes(q))}</script></html>`
 
 writeFileSync(new URL('index.html', dir), html)
-console.log(COLUNAS.map((c) => `${c}: ${col[c].length}`).join(' | '))
+console.log(ETAPAS.map((e, n) => `${e.nome}: ${col[n].length}`).join(' | '))
