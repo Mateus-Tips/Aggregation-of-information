@@ -64,9 +64,15 @@ const lista = (itens) => {
   }).join('')
 }
 
+// Projeto = primeira palavra da frente ("Farol Front" e "Farol Hub" viram Farol). Cada um ganha um matiz fixo.
+const projeto = (t) => (partes(t)[0].split(' ')[0] || '')
+const MATIZ = [220, 120, 30, 285, 350, 180, 60, 255, 95]
+const projetos = [...new Set(col.flat().map((i) => projeto(i.titulo)).filter(Boolean))].sort()
+const matiz = (t) => { const n = projetos.indexOf(projeto(t)); return n < 0 ? '' : ` style="--h:${MATIZ[n % MATIZ.length]}"` }
+
 const card = (i) => {
   const [frente, titulo] = partes(i.titulo)
-  return `<li><a href="${esc(i.url)}" target="_blank" rel="noopener">
+  return `<li${matiz(i.titulo)}><a href="${esc(i.url)}" target="_blank" rel="noopener">
 <span class="topo-card"><span class="frente">${esc(frente)}</span><time datetime="${i.criado}">${dia(i.criado)}</time></span><span class="titulo">${esc(titulo)}</span>
 <span class="pe"><span class="status">${esc(i.status)}${i.onde ? ` em ${esc(i.onde)}` : ''}</span><span class="id">${esc(i.key)}</span></span></a></li>`
 }
@@ -109,8 +115,15 @@ section h2{margin:0 0 10px;font-size:15px;font-weight:700;padding-bottom:8px;bor
 ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 a{display:grid;gap:4px;padding:12px 12px 10px;border-radius:10px;background:var(--folha);border:1px solid var(--linha);color:inherit;text-decoration:none}
 a:hover{border-color:var(--c)}
+li[style] a{background:hsl(var(--h) 55% 96%);border-color:hsl(var(--h) 35% 86%)}
+li[style] .frente{color:hsl(var(--h) 45% 36%)}
+@media (prefers-color-scheme:dark){
+  li[style] a{background:hsl(var(--h) 22% 17%);border-color:hsl(var(--h) 20% 26%)}
+  li[style] .frente{color:hsl(var(--h) 60% 74%)}
+}
+li[style] a:hover{border-color:var(--c)}
 .topo-card{display:flex;justify-content:space-between;gap:8px;font-size:12px}
-.frente{font-weight:600;color:var(--c)}
+.frente{font-weight:600;color:var(--apagado)}
 time{flex:none;color:var(--apagado);font-variant-numeric:tabular-nums}
 .mes{display:flex;align-items:center;gap:8px;margin:6px 2px 0;font-size:12px;color:var(--apagado)}
 .mes:first-child{margin-top:0}

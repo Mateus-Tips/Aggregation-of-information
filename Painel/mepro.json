@@ -22,7 +22,6 @@
     ["PD-104686", "Tarefas pendentes", "[iPaaS Back] Spike: usar tópicos eproc-<documento>-data no Router", "2026-11-23"],
     ["PD-93825", "In Development", "[Ecossistemas] Envio de Eventos/Webhook completo para o cliente", "2026-11-16"],
     ["TASK-49978", "Tarefas pendentes", "Skills pessoais", "2026-10-16"],
-    ["TASK-49551", "Backlog", "[Partner Portal] Trocar filtro \"Integração\" por \"Tipo do documento\" em Executions", "2026-09-08"],
     ["TASK-49234", "Selected for Development", "[Ecossistemas Agentic Loop] Agentic Loop para migração de projetos", "2026-08-20"]
   ]
 }
