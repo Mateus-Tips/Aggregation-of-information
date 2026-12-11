@@ -1,6 +1,7 @@
 {
-  "atualizado": "2026-12-10",
+  "atualizado": "2026-12-11",
   "cards": [
+    ["PF-94933", "Code Review", "[iPaaS Back] Atualizar ME.AspNet.Extensions para 10.18.1 (NU1903)", "2026-12-11"],
     ["PD-105862", "In Development", "[SSO Hipster] B7 - Dashboard Grafana local", "2026-12-10"],
     ["PD-105828", "Code Review", "[SSO Hipster] B4 - E2E ativar e desativar SSO", "2026-12-09"],
     ["PD-105824", "Code Review", "[SSO Hipster] B9 - Formulário OpenID libera o salvar depois de corrigir campo obrigatório", "2026-12-09"],
@@ -17,9 +18,7 @@
     ["PD-105430", "Tarefas pendentes", "[SSO Hipster] Etapa 3: atualizar axios e módulo de observabilidade", "2026-12-03"],
     ["PD-105342", "Tarefas pendentes", "[SSO Hipster] Atualizar dependências e corrigir vulnerabilidades", "2026-12-02"],
     ["PD-105231", "Code Review", "[iPaaS Front] Campo Client ID fixo no fluxo inbound de catálogo do fornecedor", "2026-12-01"],
-    ["PD-105230", "Preparação para QA", "[iPaaS Back] Contrato inbound de catálogo de preço (bulk V2) para fornecedor", ""],
     ["PD-105074", "Tarefas pendentes", "[SSO Hipster] Experimento agentic: testes, observabilidade e esteira de bots", "2026-11-30"],
-    ["PD-104686", "Tarefas pendentes", "[iPaaS Back] Spike: usar tópicos eproc-<documento>-data no Router", "2026-11-23"],
     ["PD-93825", "In Development", "[Ecossistemas] Envio de Eventos/Webhook completo para o cliente", "2026-11-16"],
     ["TASK-49978", "Tarefas pendentes", "Skills pessoais", "2026-10-16"],
     ["TASK-49234", "Selected for Development", "[Ecossistemas Agentic Loop] Agentic Loop para migração de projetos", "2026-08-20"]
