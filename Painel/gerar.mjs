@@ -20,7 +20,7 @@ const ETAPAS = [
 ]
 const BACKLOG = ['In Development', 'Selected for Development', 'Refinement', 'Tarefas pendentes', 'Backlog']
 // Preparação para QA em diante já saiu da minha mão: não aparece.
-const SAIU = ['Preparação para QA', 'Preparação para STG', 'Preparation For Production']
+const SAIU = ['Ready For Testing QA', 'Preparação para QA', 'Preparação para STG', 'Preparation For Production']
 const col = ETAPAS.map(() => [])
 const comMr = new Set()
 
