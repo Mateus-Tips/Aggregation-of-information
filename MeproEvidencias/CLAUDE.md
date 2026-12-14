@@ -42,3 +42,7 @@ Pendências da sessão anterior: `PENDENCIAS.md`.
 ## Trunk (Chrome)
 - Login no portal: botão "Entrar com a conta ME" (Keycloak me-trunk loga sozinho; o uid da página some, conferir `location.href`).
 - Dado que não existe: gerar requisição real (API key temporária em /apikeys, Basic key:secret em trunk.api.mercadoe.com, apagar depois).
+
+## Versionamento
+- Esta pasta fica no repo `Aggregation-of-information` (GitHub público, branch `main`). Depois de atualizar `PENDENCIAS.md` ou salvar prints: `git add MeproEvidencias && git commit -m "docs: ..." && git push origin main`.
+- Repo é público: nunca salvar token, secret de API key, senha ou metadata com chave privada aqui.
