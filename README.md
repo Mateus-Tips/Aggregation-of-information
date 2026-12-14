@@ -17,6 +17,7 @@ O trabalho do dia a dia na empresa roda no **GitLab**, não aqui. Este repo exis
 |-------|----------|
 | `AI-slides/` | Slides e apresentações |
 | `BragDocument/` | Brag document (`empresas/`, `pessoal/`) |
+| `MeproEvidencias/` | Evidências de teste no trunk e status dos cards ME.PRO (`PENDENCIAS.md`, `prints/`) |
 | `Git/` | Guias de workflow Git |
 | `Painel/` | Kanban das tasks (ME Pro + MRs abertos). `node Painel/gerar.mjs` gera `Painel/index.html` |
 | `Tests/` | Anotações de testes (Jest, Vitest) |
