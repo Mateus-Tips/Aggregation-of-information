@@ -9,6 +9,8 @@ const glab = (path) =>
 const ticketDe = (s) => (s.match(/\b(?:PD|PF|CP|PI|TASK)-\d+/) || [])[0]
 
 const { atualizado, cards } = JSON.parse(readFileSync(new URL('mepro.json', dir), 'utf8'))
+// Lembretes soltos (não são card): editar afazer.json e rodar de novo. Feito = apagar a linha.
+const afazer = JSON.parse(readFileSync(new URL('afazer.json', dir), 'utf8'))
 const meta = Object.fromEntries(cards.map(([key, status, titulo, criado]) => [key, { key, status, titulo, criado }]))
 
 const ETAPAS = [
@@ -129,6 +131,11 @@ time{flex:none;color:var(--apagado);font-variant-numeric:tabular-nums}
 .pe{display:flex;justify-content:space-between;gap:8px;margin-top:4px;font-size:12.5px;color:var(--apagado)}
 .status{overflow-wrap:anywhere}
 .id{flex:none;font-size:11px;opacity:.7;font-variant-numeric:tabular-nums}
+.afazer{max-width:1500px;margin:0 auto 22px;padding:14px 16px;border-radius:10px;background:var(--folha);border:1px solid var(--linha);border-left:4px solid var(--review)}
+.afazer h2{margin:0 0 8px;font-size:15px;font-weight:700}
+.afazer ul{gap:6px}
+.afazer li{position:relative;padding-left:18px;font-size:14px;overflow-wrap:anywhere}
+.afazer li::before{content:"";position:absolute;left:2px;top:.5em;width:7px;height:7px;border-radius:50%;background:var(--review)}
 .vazio{margin:0;padding:14px 12px;border:1px dashed var(--linha);border-radius:10px;color:var(--apagado);font-size:13px}
 [hidden]{display:none!important}
 
@@ -140,6 +147,7 @@ time{flex:none;color:var(--apagado);font-variant-numeric:tabular-nums}
 <header class="topo"><div><h1>Painel</h1>
 <p class="quando">MRs lidos às ${agora}. Cards do ME Pro de ${d}/${m}/${a}.</p></div>
 <input id="q" type="search" placeholder="Filtrar por nome, frente ou ID" aria-label="Filtrar cards" oninput="f(this.value)"></header>
+${afazer.length ? `<div class="afazer"><h2>A fazer</h2><ul>${afazer.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
 <ol class="esteira" aria-label="Quantos cards em cada etapa">
 ${ETAPAS.map((e, n) => `<li style="--c:var(--${e.cor})"><b class="${col[n].length ? '' : 'zero'}">${col[n].length}</b><span>${esc(e.nome)}</span></li>`).join('')}
 </ol><main>
