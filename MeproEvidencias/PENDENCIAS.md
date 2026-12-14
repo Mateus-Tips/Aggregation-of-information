@@ -1,4 +1,4 @@
-# Pendências (estado em 2026-12-11)
+# Pendências (estado em 2026-12-14)
 
 Formato: toda menção a card leva chave + título + link.
 
@@ -29,12 +29,15 @@ Formato: toda menção a card leva chave + título + link.
 - [PD-105598 - [SSO Hipster] B3 - E2E fluxo OpenID](https://me.pro.mercadoe.rocks/pd-105598) (me-sso-hipster [!86](https://gitlab.miisy.me/identity/meweb/me-sso-hipster/-/merge_requests/86))
 
 - [PD-105798 - [Login Hipster] Etapa 1: atualizar lockfile e remover deps sem uso](https://me.pro.mercadoe.rocks/pd-105798) (me-login-hipster [!176](https://gitlab.miisy.me/identity/meweb/me-login-hipster/-/merge_requests/176))
+- [PD-105824 - [SSO Hipster] B9 - Formulário OpenID libera o salvar depois de corrigir campo obrigatório](https://me.pro.mercadoe.rocks/pd-105824) (me-sso-hipster [!87](https://gitlab.miisy.me/identity/meweb/me-sso-hipster/-/merge_requests/87)): card já estava em Ready For Testing QA (movido pelo Mateus, print PD-105824-1.png anexado), status mantido.
+- [PD-105828 - [SSO Hipster] B4 - E2E ativar e desativar SSO](https://me.pro.mercadoe.rocks/pd-105828) (me-sso-hipster [!88](https://gitlab.miisy.me/identity/meweb/me-sso-hipster/-/merge_requests/88)): card já estava em Ready For Testing QA (print PD-105828-1.png anexado), status mantido.
+- [PF-94933 - [iPaaS Back] Atualizar ME.AspNet.Extensions para 10.18.1 (NU1903)](https://me.pro.mercadoe.rocks/pf-94933) (integration-hub [!361](https://gitlab.miisy.me/partner-ecosystem/integration-hub/-/merge_requests/361)): mergeado, deploy develop ok, hub respondendo no trunk.
+- [PD-105510 - [Farol Hub] Guardar o Farol de Integração por organização (ReadinessAssessment)](https://me.pro.mercadoe.rocks/pd-105510) (integration-hub [!356](https://gitlab.miisy.me/partner-ecosystem/integration-hub/-/merge_requests/356)): mergeado, deploy develop ok; swagger do trunk lista GET/PUT /v1/integration-lighthouse e sem token responde 401. GET/PUT autenticado não testado (Hub exige JWT de usuário; API key Basic dá 401).
 
 ## Em Code Review
-- [PD-105824 - [SSO Hipster] B9 - Formulário OpenID libera o salvar depois de corrigir campo obrigatório](https://me.pro.mercadoe.rocks/pd-105824) (me-sso-hipster [!87](https://gitlab.miisy.me/identity/meweb/me-sso-hipster/-/merge_requests/87))
-- [PD-105828 - [SSO Hipster] B4 - E2E ativar e desativar SSO](https://me.pro.mercadoe.rocks/pd-105828) (me-sso-hipster [!88](https://gitlab.miisy.me/identity/meweb/me-sso-hipster/-/merge_requests/88))
-- [PF-94933 - [iPaaS Back] Atualizar ME.AspNet.Extensions para 10.18.1 (NU1903)](https://me.pro.mercadoe.rocks/pf-94933) (integration-hub [!361](https://gitlab.miisy.me/partner-ecosystem/integration-hub/-/merge_requests/361))
-- [PD-105510 - [Farol Hub] Guardar o Farol de Integração por organização (ReadinessAssessment)](https://me.pro.mercadoe.rocks/pd-105510) (integration-hub [!356](https://gitlab.miisy.me/partner-ecosystem/integration-hub/-/merge_requests/356))
+- [PD-105511 - [Farol Front] Página do Farol, BFF, salvar e retomar e etapa 1 (projeto)](https://me.pro.mercadoe.rocks/pd-105511) (partner-portal [!589](https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/589))
+- [PD-106047 - [SSO Hipster] Etapa 4: remover deps sem uso e subir patches de baixo risco](https://me.pro.mercadoe.rocks/pd-106047) (me-sso-hipster [!91](https://gitlab.miisy.me/identity/meweb/me-sso-hipster/-/merge_requests/91))
+- [PD-105430 - [SSO Hipster] Etapa 3: atualizar axios e módulo de observabilidade](https://me.pro.mercadoe.rocks/pd-105430) (me-sso-hipster [!90](https://gitlab.miisy.me/identity/meweb/me-sso-hipster/-/merge_requests/90))
 - [PD-105762 - Server Instructions (Diagnostics): direcionar o cliente ao próprio time de TI/integração em rejeição de mapeamento (DELIVERY/BUSINESS)](https://me.pro.mercadoe.rocks/pd-105762) (integration-hub [!357](https://gitlab.miisy.me/partner-ecosystem/integration-hub/-/merge_requests/357))
 - [PD-105231 - [iPaaS Front] Campo Client ID fixo no fluxo inbound de catálogo do fornecedor](https://me.pro.mercadoe.rocks/pd-105231) (partner-portal [!561](https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/561))
 
