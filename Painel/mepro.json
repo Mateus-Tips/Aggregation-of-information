@@ -1,6 +1,7 @@
 {
   "atualizado": "2026-12-15",
   "cards": [
+    ["PD-106264", "In Development", "[SSO Hipster] Etapa 5: corrigir tmp e subir patches de libs internas", "2026-12-15"],
     ["PD-106242", "Tarefas pendentes", "[Login Hipster] Etapa 7: Nuxt 2.18.1, Vue 2.7.16 e libs de runtime", "2026-12-15"],
     ["PD-106241", "Tarefas pendentes", "[Login Hipster] Etapa 6: atualizar toolchain (Babel, Jest, Playwright, Sass)", "2026-12-15"],
     ["PD-106240", "Tarefas pendentes", "[Login Hipster] Etapa 5: minors transitivos de servidor e build (só lockfile)", "2026-12-15"],
