@@ -2,7 +2,7 @@
 
 MRs e decisões que ainda não viraram task. Ao registrar ou resolver, apagar a linha.
 
-- [ ] **PF-94718 (partner-portal !597 e me-login-hipster !179, token npm removido do `.npmrc`):** abertos em 2026-12-15, sem aprovação e 1 thread aberta em cada (2026-12-15). O !597 também troca o Dockerfile para `node-24-runtime`. A revogação do token no Nexus fica com o SRE, depois que os dois passarem no pipeline. Registrar quando mergearem.
+- [ ] **PF-94718 (partner-portal !597, token npm removido do `.npmrc`):** aberto em 2026-12-15, sem aprovação e 1 thread aberta (2026-12-15). Também troca o Dockerfile para `node-24-runtime`. O me-login-hipster !179 já mergeou e está na [task](tasks/2026-12-15_PF-94718_token-npm-login-hipster/README.md). A revogação do token no Nexus fica com o SRE, depois que os dois passarem no pipeline. Adicionar o !597 na task quando mergear.
 - [ ] **PD-105511 (partner-portal !589, página do Farol com a etapa 1 do projeto):** aberto em 2026-12-11, 2 aprovações (eliseu.mendes, alineykikuchi) e 1 thread aberta em 2026-12-15. O Hub ([PD-105510](tasks/2026-12-11_PD-105510_farol-integracao-hub/README.md)) já entrou. Registrar quando mergear.
 - [ ] **PD-105430 (me-sso-hipster !90, axios e módulo de observabilidade):** 2 aprovações (eliseu.mendes, alineykikuchi) e nenhuma thread aberta em 2026-12-15. Registrar quando mergear.
 - [ ] **PD-106047 (me-sso-hipster !91, deps sem uso e patches de baixo risco):** 2 aprovações (eliseu.mendes, alineykikuchi) e 1 thread aberta em 2026-12-15. Registrar quando mergear.

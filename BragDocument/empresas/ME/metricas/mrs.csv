@@ -410,3 +410,4 @@ data,url,projeto,estado,titulo,cards,fonte
 2026-12-10,https://gitlab.miisy.me/partner-ecosystem/integration-hub/-/merge_requests/356,partner-ecosystem/integration-hub,opened,ME.PRO PD-105510 - store the integration readiness assessment per organization,PD-105510 PD-105511,mepro
 2026-12-15,https://gitlab.miisy.me/identity/meweb/me-login-hipster/-/merge_requests/177,identity/meweb/me-login-hipster,merged,ME.PRO PD-106045 - pin patched minimatch and tmp via resolutions,PD-106045,brag
 2026-12-15,https://gitlab.miisy.me/identity/meweb/me-login-hipster/-/merge_requests/178,identity/meweb/me-login-hipster,merged,ME.PRO PD-106046 - bump axios to patched version,PD-106046,brag
+2026-12-15,https://gitlab.miisy.me/identity/meweb/me-login-hipster/-/merge_requests/179,identity/meweb/me-login-hipster,merged,ME.PRO PF-94718 - remove hardcoded npm token from .npmrc,PF-94718,brag
