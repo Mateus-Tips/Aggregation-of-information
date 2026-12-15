@@ -20,7 +20,7 @@ const ETAPAS = [
   { nome: 'Pendente merge', cor: 'merge', vazio: 'Nada aprovado esperando merge.' },
   { nome: 'Pendente teste', cor: 'teste', vazio: 'Nada mergeado esperando teste.' },
 ]
-const BACKLOG = ['In Development', 'Selected for Development', 'Refinement', 'Tarefas pendentes', 'Backlog']
+const BACKLOG = ['In Development', 'Selected for Development', 'Refinement', 'Tarefas pendentes', 'Backlog', 'Backlog de Produtos']
 // Preparação para QA em diante já saiu da minha mão: não aparece.
 const SAIU = ['Ready For Testing QA', 'Preparação para QA', 'Preparação para STG', 'Preparation For Production']
 const col = ETAPAS.map(() => [])
