@@ -23,6 +23,8 @@ const ETAPAS = [
 const BACKLOG = ['In Development', 'Selected for Development', 'Refinement', 'Tarefas pendentes', 'Backlog', 'Backlog de Produtos']
 // Preparação para QA em diante já saiu da minha mão: não aparece.
 const SAIU = ['Ready For Testing QA', 'Preparação para QA', 'Preparação para STG', 'Preparation For Production']
+// Card sem MR aberto que eu considero em draft (MR fechado, esperando validação). Tirar quando resolver.
+const DRAFT = { 'PD-105862': 'Validar com o Rafa' }
 const col = ETAPAS.map(() => [])
 const comMr = new Set()
 
@@ -42,6 +44,7 @@ for (const mr of glab('merge_requests?scope=created_by_me&state=opened&per_page=
 
 for (const card of Object.values(meta)) {
   if (comMr.has(card.key) || SAIU.includes(card.status)) continue
+  if (DRAFT[card.key]) { col[1].push({ ...card, status: DRAFT[card.key], url: `https://me.pro.mercadoe.rocks/${card.key.toLowerCase()}` }); continue }
   col[BACKLOG.includes(card.status) ? 0 : 4].push({ ...card, url: `https://me.pro.mercadoe.rocks/${card.key.toLowerCase()}` })
 }
 for (const c of col) c.sort((a, b) => b.criado.localeCompare(a.criado))
