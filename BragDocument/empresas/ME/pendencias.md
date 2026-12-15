@@ -4,7 +4,7 @@ MRs e decisões que ainda não viraram task. Ao registrar ou resolver, apagar a 
 
 - [ ] **Revogação do token npm no Nexus (PF-94718):** os dois MRs (me-login-hipster !179 e partner-portal !597) mergearam em 2026-12-15 e estão na [task](tasks/2026-12-15_PF-94718_token-npm-login-hipster/README.md). A revogação fica com o SRE. Atualizar a task quando acontecer.
 - [ ] **PD-105511 (partner-portal !589, página do Farol com a etapa 1 do projeto):** aberto em 2026-12-11, 2 aprovações (eliseu.mendes, alineykikuchi) e nenhuma thread aberta em 2026-12-15. O Hub ([PD-105510](tasks/2026-12-11_PD-105510_farol-integracao-hub/README.md)) já entrou. Registrar quando mergear.
-- [ ] **PD-105430 (me-sso-hipster !90, axios e módulo de observabilidade):** 2 aprovações (eliseu.mendes, alineykikuchi) e nenhuma thread aberta em 2026-12-15. Registrar quando mergear.
+- [ ] **PD-105430 (me-sso-hipster !90, axios e módulo de observabilidade):** 3 aprovações (eliseu.mendes, alineykikuchi, rafael.oliveira) e nenhuma thread aberta em 2026-12-15. Conflito com develop, precisa de rebase. Registrar quando mergear.
 - [ ] **PD-106194 (integration-hub !363, métrica de flows por workflow):** aberto em 2026-12-14, sem aprovação e 2 threads abertas em 2026-12-15. Gauge `integration_flows` por tenant, base do painel de integrações por workflow ([PD-106193](https://me.pro.mercadoe.rocks/pd-106193)). Registrar quando mergear.
 - [ ] **PD-105512 (partner-portal !595, Farol etapa 2: ERP e documentos):** aberto em 2026-12-14 (saiu de Draft em 2026-12-15), empilhado no !589, sem aprovação e 2 threads abertas em 2026-12-15. Registrar quando mergear.
 - [ ] **PD-105862 (dashboard Grafana do SSO):** o !89 foi fechado sem merge em 2026-12-10. Falta validar com o Rafa; registrar quando entrar.
