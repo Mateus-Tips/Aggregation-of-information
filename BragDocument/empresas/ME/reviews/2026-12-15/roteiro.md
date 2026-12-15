@@ -24,6 +24,8 @@ Período 2026-11-04 → 2026-12-15. São 60 tasks, apresentadas em 5 blocos por 
 
 **Mensagem:** um pedido criado no eProc já vira uma execução na fila, sem ninguém chamar a API.
 
+**Slide "Como funciona" (abrir por ele):** eProc → Redpanda → **Router** → **fila `pending.executions`** → Event Worker. Em azul está o que eu fiz: o Router lê o evento do tópico, monta a mensagem com tenant, documento e chave, e publica na fila. A chave impede que o mesmo evento rode duas vezes. O Event Worker, que roda a integração do cliente, é o próximo passo.
+
 - **Do zero até 25 tópicos no trunk.** Começou lendo só o `eproc-order-created` e logando (PD-104682). Hoje lê os tópicos de created, updated e deleted dos documentos do eProc: pedido, pré-pedido, contrato, nota, requisição, cotação etc. (PD-104685, PD-105017, PD-105018).
 - **Cada evento vira uma mensagem na `pending.executions`,** num formato único que o Router e o Schedule publicam e o Event Worker consome. A chave de idempotência é montada dentro da classe (PD-104683, PD-104944).
 - **Módulo próprio:** a mesma imagem do Hub sobe só o Router, no mesmo modelo do Scheduler, sem Mongo nem API (PD-104972, PD-105464). Deployment e usuário no Redpanda em PD-104684.
@@ -36,6 +38,8 @@ Período 2026-11-04 → 2026-12-15. São 60 tasks, apresentadas em 5 blocos por 
 ## 2. iPaaS: fornecedor no Hub, ponta a ponta (2 min)
 
 **Mensagem:** o primeiro fluxo de fornecedor passou por 4 repos e chegou no developer portal.
+
+**Slide "Como funciona" (abrir por ele):** o ERP do fornecedor manda o catálogo, o **Hub (`price-catalog`)** converte pelo mapeamento e envia pro bulk V2 da Supplier Catalogs API. O comprador de destino não vem na chamada: o fornecedor escolhe uma vez no **wizard**. Os campos do mapeamento vêm do **spec da V2**, que agora é publicado no developer portal junto com o guia.
 
 - **Hub:** o `price-catalog` é o primeiro documento inbound de fornecedor e envia o catálogo de preço pro bulk V2 da Supplier Catalogs API (PD-105230).
 - **Wizard:** o Client ID do comprador virou "Configuração do fluxo" e saiu da URL e dos exemplos de chamada (PD-105231).

@@ -574,6 +574,92 @@
 
         .close-q { font-size: 200px; line-height: 0.9; }
 
+
+        /* ===========================================
+           FLOW DIAGRAM (how it works)
+           =========================================== */
+        .flow {
+            display: flex;
+            align-items: stretch;
+            gap: 0;
+            margin-top: 24px;
+        }
+
+        .node {
+            flex: 1;
+            border: 3px solid var(--ink);
+            background: var(--paper);
+            padding: 28px 26px;
+            min-height: 260px;
+        }
+
+        .node .node-name {
+            font-family: var(--font-display);
+            font-weight: 800;
+            font-size: 34px;
+            line-height: 1.05;
+            letter-spacing: -0.02em;
+            margin-bottom: 14px;
+        }
+
+        .node p { font-size: 25px; line-height: 1.3; color: var(--muted); }
+        .node code { font-size: 22px; }
+        .node .node-code { font-family: monospace; font-size: 19px; margin-bottom: 10px; color: var(--accent); }
+        .node.mine .node-code { color: var(--paper); }
+
+        .node.mine {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: var(--paper);
+            box-shadow: 14px 14px 0 var(--ink);
+        }
+
+        .node.mine p { color: rgba(255, 255, 255, 0.85); }
+        .node.next { border-style: dashed; }
+
+        .arrow {
+            flex: 0 0 72px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-display);
+            font-weight: 800;
+            font-size: 48px;
+            color: var(--accent);
+        }
+
+        .feeds {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+            margin-top: 64px;
+        }
+
+        .feed {
+            position: relative;
+            background: var(--accent);
+            color: var(--paper);
+            padding: 22px 26px;
+            font-size: 27px;
+            line-height: 1.3;
+        }
+
+        .feed b { font-family: var(--font-display); }
+
+        .legend {
+            display: flex;
+            gap: 56px;
+            margin-top: 56px;
+            font-family: var(--font-display);
+            font-weight: 700;
+            font-size: 24px;
+        }
+
+        .legend span { display: inline-flex; align-items: center; gap: 14px; }
+        .legend i { display: inline-block; width: 26px; height: 26px; border: 3px solid var(--ink); }
+        .legend i.mine { background: var(--accent); border-color: var(--accent); }
+        .legend i.next { border-style: dashed; }
+
         /* ===========================================
            DECK CHROME (outside the stage)
            =========================================== */
@@ -650,7 +736,7 @@
     <div class="deck-viewport">
         <main class="deck-stage" id="deckStage">
 
-            <!-- === 1. TITLE === -->
+            <!-- === TITLE === -->
             <section class="slide active">
                 <div class="title-block block-in"><span>60<em>entregas</em></span></div>
                 <div class="inner">
@@ -665,10 +751,10 @@
                         <span>Dev Portal</span>
                     </div>
                 </div>
-                <div class="footer"><span>Review 15.12.2026</span><span>01 / 12</span></div>
+                <div class="footer"><span>Review 15.12.2026</span><span>01 / 14</span></div>
             </section>
 
-            <!-- === 2. OVERVIEW === -->
+            <!-- === OVERVIEW === -->
             <section class="slide">
                 <div class="inner">
                     <div class="kicker reveal">Visão geral</div>
@@ -701,20 +787,62 @@
                         </div>
                     </div>
                 </div>
-                <div class="footer"><span>Review 15.12.2026</span><span>02 / 12</span></div>
+                <div class="footer"><span>Review 15.12.2026</span><span>02 / 14</span></div>
             </section>
 
-            <!-- === 3. ROUTER: STATEMENT === -->
+            <!-- === ROUTER: STATEMENT === -->
             <section class="slide">
                 <div class="inner">
                     <div class="kicker reveal">01 — Router de eventos</div>
                     <h1 class="statement reveal">Pedido criado no eProc já vira <span class="accent">execução</span></h1>
                     <p class="statement-sub muted reveal">O Router lê os eventos do eProc e publica cada um na fila <code>pending.executions</code>, de onde o Event Worker consome.</p>
                 </div>
-                <div class="footer"><span>PD-104682 · PD-104683 · PD-104944</span><span>03 / 12</span></div>
+                <div class="footer"><span>PD-104682 · PD-104683 · PD-104944</span><span>03 / 14</span></div>
             </section>
 
-            <!-- === 4. ROUTER: DETAIL === -->
+            <!-- === ROUTER: HOW IT WORKS === -->
+            <section class="slide">
+                <div class="inner">
+                    <div class="kicker reveal">01 — Router de eventos</div>
+                    <h2 class="reveal">Como funciona</h2>
+                    <div class="flow reveal">
+                        <div class="node">
+                            <div class="node-name">eProc</div>
+                            <p>Um pedido é criado, alterado ou excluído</p>
+                        </div>
+                        <div class="arrow">→</div>
+                        <div class="node">
+                            <div class="node-name">Redpanda</div>
+                            <p class="node-code">eproc-order-created</p>
+                            <p>O evento cai num tópico</p>
+                        </div>
+                        <div class="arrow">→</div>
+                        <div class="node mine">
+                            <div class="node-name">Router de eventos</div>
+                            <p>Lê o evento e monta a mensagem com tenant, documento e chave</p>
+                        </div>
+                        <div class="arrow">→</div>
+                        <div class="node mine">
+                            <div class="node-name">Fila de execuções</div>
+                            <p class="node-code">pending.executions</p>
+                            <p>Formato único, sem duplicar evento</p>
+                        </div>
+                        <div class="arrow">→</div>
+                        <div class="node next">
+                            <div class="node-name">Event Worker</div>
+                            <p>Roda a integração do cliente com o documento</p>
+                        </div>
+                    </div>
+                    <div class="legend reveal">
+                        <span><i class="mine"></i>O que eu fiz</span>
+                        <span><i></i>Já existia</span>
+                        <span><i class="next"></i>Próximo passo</span>
+                    </div>
+                </div>
+                <div class="footer"><span>PD-104682 · PD-104683 · PD-104944</span><span>04 / 14</span></div>
+            </section>
+
+            <!-- === ROUTER: DETAIL === -->
             <section class="slide">
                 <div class="inner">
                     <div class="kicker reveal">01 — Router de eventos</div>
@@ -738,10 +866,44 @@
                         </div>
                     </div>
                 </div>
-                <div class="footer"><span>Review 15.12.2026</span><span>04 / 12</span></div>
+                <div class="footer"><span>Review 15.12.2026</span><span>05 / 14</span></div>
             </section>
 
-            <!-- === 5. SUPPLIER END TO END === -->
+            <!-- === SUPPLIER: HOW IT WORKS === -->
+            <section class="slide">
+                <div class="inner">
+                    <div class="kicker reveal">02 — Fornecedor no Hub</div>
+                    <h2 class="reveal">Como funciona</h2>
+                    <div class="flow reveal">
+                        <div class="node">
+                            <div class="node-name">ERP do fornecedor</div>
+                            <p>Manda o catálogo de preço no formato dele</p>
+                        </div>
+                        <div class="arrow">→</div>
+                        <div class="node mine">
+                            <div class="node-name">Integration Hub</div>
+                            <p class="node-code">price-catalog</p>
+                            <p>Converte pelo mapeamento e já sabe pra qual comprador vai</p>
+                        </div>
+                        <div class="arrow">→</div>
+                        <div class="node">
+                            <div class="node-name">Supplier Catalogs API</div>
+                            <p>Recebe no bulk V2 e atualiza o catálogo do comprador</p>
+                        </div>
+                    </div>
+                    <div class="feeds reveal">
+                        <div class="feed"><b>Wizard:</b> o fornecedor escolhe o comprador (Client ID) uma vez, na configuração do fluxo</div>
+                        <div class="feed"><b>Developer portal:</b> spec e guia da V2 publicados, e o mapeamento lê os campos de lá</div>
+                    </div>
+                    <div class="legend reveal">
+                        <span><i class="mine"></i>O que eu fiz</span>
+                        <span><i></i>Já existia</span>
+                    </div>
+                </div>
+                <div class="footer"><span>PD-105230 · PD-105231 · PD-105645 · PD-105232</span><span>06 / 14</span></div>
+            </section>
+
+            <!-- === SUPPLIER END TO END === -->
             <section class="slide">
                 <div class="inner">
                     <div class="kicker reveal">02 — Fornecedor no Hub</div>
@@ -753,10 +915,10 @@
                         <li data-n="04">Developer portal: guia da V2 em pt e en<span class="tag">PD-105232</span></li>
                     </ul>
                 </div>
-                <div class="footer"><span>Review 15.12.2026</span><span>05 / 12</span></div>
+                <div class="footer"><span>Review 15.12.2026</span><span>07 / 14</span></div>
             </section>
 
-            <!-- === 6. MAPPING === -->
+            <!-- === MAPPING === -->
             <section class="slide">
                 <div class="inner split">
                     <div>
@@ -773,10 +935,10 @@
                         <figcaption>Vermelho segura a etapa, amarelo é aviso</figcaption>
                     </figure>
                 </div>
-                <div class="footer"><span>Review 15.12.2026</span><span>06 / 12</span></div>
+                <div class="footer"><span>Review 15.12.2026</span><span>08 / 14</span></div>
             </section>
 
-            <!-- === 7. SCREENS === -->
+            <!-- === SCREENS === -->
             <section class="slide">
                 <div class="inner two-shots">
                     <h2 class="reveal">Portal mais fácil de usar</h2>
@@ -789,10 +951,10 @@
                         <figcaption><b>Dashboard:</b> KPIs mais claros, legível no celular</figcaption>
                     </figure>
                 </div>
-                <div class="footer"><span>MW-93182 · MW-93020 · MW-93424 · PD-93811 · MW-93320 · PD-93612</span><span>07 / 12</span></div>
+                <div class="footer"><span>MW-93182 · MW-93020 · MW-93424 · PD-93811 · MW-93320 · PD-93612</span><span>09 / 14</span></div>
             </section>
 
-            <!-- === 8. iPaaS: ALSO === -->
+            <!-- === iPaaS: ALSO === -->
             <section class="slide">
                 <div class="inner">
                     <div class="kicker reveal">03 — Partner Portal (iPaaS)</div>
@@ -817,10 +979,10 @@
                         </div>
                     </div>
                 </div>
-                <div class="footer"><span>Review 15.12.2026</span><span>08 / 12</span></div>
+                <div class="footer"><span>Review 15.12.2026</span><span>10 / 14</span></div>
             </section>
 
-            <!-- === 9. SSO HIPSTER === -->
+            <!-- === SSO HIPSTER === -->
             <section class="slide">
                 <div class="inner">
                     <div class="kicker reveal">04 — SSO Hipster</div>
@@ -845,10 +1007,10 @@
                         </div>
                     </div>
                 </div>
-                <div class="footer"><span>Review 15.12.2026</span><span>09 / 12</span></div>
+                <div class="footer"><span>Review 15.12.2026</span><span>11 / 14</span></div>
             </section>
 
-            <!-- === 10. SECURITY === -->
+            <!-- === SECURITY === -->
             <section class="slide">
                 <div class="inner">
                     <div class="kicker reveal">05 — Segurança</div>
@@ -873,10 +1035,10 @@
                         </div>
                     </div>
                 </div>
-                <div class="footer"><span>Review 15.12.2026</span><span>10 / 12</span></div>
+                <div class="footer"><span>Review 15.12.2026</span><span>12 / 14</span></div>
             </section>
 
-            <!-- === 11. IDENTITY DASHBOARD === -->
+            <!-- === IDENTITY DASHBOARD === -->
             <section class="slide">
                 <div class="inner split">
                     <div>
@@ -893,10 +1055,10 @@
                         <figcaption>Seção Operações (prod)</figcaption>
                     </figure>
                 </div>
-                <div class="footer"><span>PD-93540</span><span>11 / 12</span></div>
+                <div class="footer"><span>PD-93540</span><span>13 / 14</span></div>
             </section>
 
-            <!-- === 12. CLOSING === -->
+            <!-- === CLOSING === -->
             <section class="slide brand">
                 <div class="inner">
                     <div class="kicker reveal">Resumo</div>
@@ -907,13 +1069,13 @@
                         <li><b>Em andamento:</b> Farol no portal e métrica de flows por workflow</li>
                     </ul>
                 </div>
-                <div class="footer"><span>Review 15.12.2026</span><span>12 / 12</span></div>
+                <div class="footer"><span>Review 15.12.2026</span><span>14 / 14</span></div>
             </section>
 
         </main>
     </div>
 
-    <div class="deck-controls" id="deckControls">01 / 12</div>
+    <div class="deck-controls" id="deckControls">01 / 14</div>
 
     <script>
         /* ===========================================
