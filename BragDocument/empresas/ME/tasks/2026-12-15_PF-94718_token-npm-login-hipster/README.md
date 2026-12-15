@@ -4,6 +4,7 @@ ticket: PF-94718
 ticket_url: https://me.pro.mercadoe.rocks/pf-94718
 mr:
   - https://gitlab.miisy.me/identity/meweb/me-login-hipster/-/merge_requests/179
+  - https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/597
 projeto: Login Hipster
 tipo: tech-debt
 camada: [infra]
@@ -28,7 +29,9 @@ Achado da auditoria de segurança do me-login-hipster ([PF-94717](https://me.pro
 me-login-hipster: `.npmrc`
 
 ## Resultado / impacto
-O token não vai mais em imagem nova. Remover do repo não invalida o token: ele continua no histórico e nas imagens antigas. A revogação no Nexus fica com o SRE, depois que este MR e o do partner-portal (!597, ainda aberto) passarem no pipeline. O pipeline deste MR passou.
+O token não vai mais em imagem nova. Remover do repo não invalida o token: ele continua no histórico e nas imagens antigas. A revogação no Nexus fica com o SRE, depois que este MR e o do partner-portal (!597) passarem no pipeline. O pipeline dos dois passou.
+
+O partner-portal !597 também mergeou em 2026-12-15: removeu o `_authToken` do `.npmrc` e trocou o `Dockerfile` de `node:24-alpine` + `yarn install` por `node-24-runtime` (distroless), mesmo formato do me-login-hipster ([PD-93323](https://me.pro.mercadoe.rocks/pd-93323)). Isso muda como o app sobe em todos os ambientes. Teste local: `yarn build`, build da imagem e container respondendo HTTP 200 na 8080.
 
 ## Imagens
 Sem prints (sem mudança visual).

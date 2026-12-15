@@ -4,7 +4,6 @@
     ["PD-106195", "Tarefas pendentes", "[iPaaS Dashboard] Row de integrações por workflow", "2026-12-14"],
     ["PD-106194", "Tarefas pendentes", "[iPaaS Back] Métrica de flows por workflow", "2026-12-14"],
     ["PD-106193", "Backlog de Produtos", "[Ecossistemas] Visão de integrações por workflow no iPaaS", "2026-12-14"],
-    ["PD-106047", "Code Review", "[SSO Hipster] Etapa 4: remover deps sem uso e subir patches de baixo risco", "2026-12-11"],
     ["PD-106046", "Tarefas pendentes", "[Login Hipster] Etapa 3: atualizar axios para versão corrigida", "2026-12-11"],
     ["PD-106045", "Tarefas pendentes", "[Login Hipster] Etapa 2: forçar minimatch e tmp corrigidos via resolutions", "2026-12-11"],
     ["PD-105862", "In Development", "[SSO Hipster] B7 - Dashboard Grafana local", "2026-12-10"],

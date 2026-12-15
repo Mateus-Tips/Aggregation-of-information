@@ -411,3 +411,5 @@ data,url,projeto,estado,titulo,cards,fonte
 2026-12-15,https://gitlab.miisy.me/identity/meweb/me-login-hipster/-/merge_requests/177,identity/meweb/me-login-hipster,merged,ME.PRO PD-106045 - pin patched minimatch and tmp via resolutions,PD-106045,brag
 2026-12-15,https://gitlab.miisy.me/identity/meweb/me-login-hipster/-/merge_requests/178,identity/meweb/me-login-hipster,merged,ME.PRO PD-106046 - bump axios to patched version,PD-106046,brag
 2026-12-15,https://gitlab.miisy.me/identity/meweb/me-login-hipster/-/merge_requests/179,identity/meweb/me-login-hipster,merged,ME.PRO PF-94718 - remove hardcoded npm token from .npmrc,PF-94718,brag
+2026-12-15,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/597,partner-ecosystem/partner-portal,merged,ME.PRO PF-94718 - remove hardcoded npm token from .npmrc,PF-94718,brag
+2026-12-15,https://gitlab.miisy.me/identity/meweb/me-sso-hipster/-/merge_requests/91,identity/meweb/me-sso-hipster,merged,ME.PRO PD-106047 - drop unused deps and bump low risk patches,PD-106047,brag
