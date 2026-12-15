@@ -413,3 +413,5 @@ data,url,projeto,estado,titulo,cards,fonte
 2026-12-15,https://gitlab.miisy.me/identity/meweb/me-login-hipster/-/merge_requests/179,identity/meweb/me-login-hipster,merged,ME.PRO PF-94718 - remove hardcoded npm token from .npmrc,PF-94718,brag
 2026-12-15,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/597,partner-ecosystem/partner-portal,merged,ME.PRO PF-94718 - remove hardcoded npm token from .npmrc,PF-94718,brag
 2026-12-15,https://gitlab.miisy.me/identity/meweb/me-sso-hipster/-/merge_requests/91,identity/meweb/me-sso-hipster,merged,ME.PRO PD-106047 - drop unused deps and bump low risk patches,PD-106047,brag
+2026-12-15,https://gitlab.miisy.me/identity/meweb/me-sso-hipster/-/merge_requests/90,identity/meweb/me-sso-hipster,merged,ME.PRO PD-105430 - bump axios and observability module,PD-105430,brag
+2026-12-15,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/589,partner-ecosystem/partner-portal,merged,ME.PRO PD-105511 - integration readiness page with project step,PD-105511,brag
