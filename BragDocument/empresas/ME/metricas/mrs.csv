@@ -417,3 +417,4 @@ data,url,projeto,estado,titulo,cards,fonte
 2026-12-15,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/589,partner-ecosystem/partner-portal,merged,ME.PRO PD-105511 - integration readiness page with project step,PD-105511,brag
 2026-12-16,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/595,partner-ecosystem/partner-portal,merged,ME.PRO PD-105512 - integration lighthouse erp and documents step,PD-105512,brag
 2026-12-16,https://gitlab.miisy.me/identity/meweb/me-sso-hipster/-/merge_requests/92,identity/meweb/me-sso-hipster,merged,ME.PRO PD-106264 - patch tmp and bump internal lib patches,PD-106264,brag
+2026-12-16,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/601,partner-ecosystem/partner-portal,merged,ME.PRO PD-106320 - refazer lockfile dentro da faixa e remover babel-eslint,PD-106320,brag
