@@ -15,7 +15,7 @@
     ["PD-105645", "Tarefas pendentes", "[Plataforma .NET] me-aspnet-extensions: gerar um swagger por versão da API (opt-in)", "2026-12-07"],
     ["PD-105514", "Tarefas pendentes", "[Farol Front] Etapa 4: resultado, plano e impressão", "2026-12-04"],
     ["PD-105513", "Tarefas pendentes", "[Farol Front] Etapa 3: verificações (API key, campos obrigatórios, dicionário Protheus)", "2026-12-04"],
-    ["PD-105512", "Code Review", "[Farol Front] Etapa 2: ERP e documentos", "2026-12-04"],
+    ["PD-105512", "Code Review", "[iPaaS Front] Etapa 2: ERP e documentos", "2026-12-04"],
     ["PD-105342", "Tarefas pendentes", "[SSO Hipster] Atualizar dependências e corrigir vulnerabilidades", "2026-12-02"],
     ["PD-105231", "Code Review", "[iPaaS Front] Campo Client ID fixo no fluxo inbound de catálogo do fornecedor", "2026-12-01"],
     ["PD-105074", "Tarefas pendentes", "[SSO Hipster] Experimento agentic: testes, observabilidade e esteira de bots", "2026-11-30"],
