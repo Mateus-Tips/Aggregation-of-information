@@ -415,3 +415,4 @@ data,url,projeto,estado,titulo,cards,fonte
 2026-12-15,https://gitlab.miisy.me/identity/meweb/me-sso-hipster/-/merge_requests/91,identity/meweb/me-sso-hipster,merged,ME.PRO PD-106047 - drop unused deps and bump low risk patches,PD-106047,brag
 2026-12-15,https://gitlab.miisy.me/identity/meweb/me-sso-hipster/-/merge_requests/90,identity/meweb/me-sso-hipster,merged,ME.PRO PD-105430 - bump axios and observability module,PD-105430,brag
 2026-12-15,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/589,partner-ecosystem/partner-portal,merged,ME.PRO PD-105511 - integration readiness page with project step,PD-105511,brag
+2026-12-16,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/595,partner-ecosystem/partner-portal,merged,ME.PRO PD-105512 - integration lighthouse erp and documents step,PD-105512,brag

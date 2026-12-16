@@ -18,7 +18,7 @@ O portal ganhou a página do Farol de Integração, com a barra das 4 etapas e o
 O Farol de Integração não tinha tela. O [Hub](../2026-12-11_PD-105510_farol-integracao-hub/README.md) já guardava os dados, mas o usuário não tinha como preencher nem retomar.
 
 ## Por que
-É o front do Farol, em cima dos endpoints `GET/PUT /v1/integration-lighthouse` do PD-105510. A etapa 2 vem no [PD-105512](https://me.pro.mercadoe.rocks/pd-105512), que está em review.
+É o front do Farol, em cima dos endpoints `GET/PUT /v1/integration-lighthouse` do PD-105510. A etapa 2 entrou no [PD-105512](../2026-12-16_PD-105512_farol-etapa-erp-documentos/README.md).
 
 ## Como
 - **BFF:** rota `/api/integrations/lighthouse` (GET/PUT) que só repassa ao Hub, com o novo `forwardHubPut`. O GET devolve 204 sem corpo quando o Farol ainda não existe.
