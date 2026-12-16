@@ -14,6 +14,7 @@ Repo compartilhado entre **GitHub da empresa** (conta básica, criada só para i
 - Nunca adicionar credenciais, tokens ou segredos. Links internos (Jira, GitLab), prints do produto e nomes de projeto são permitidos.
 - Novo tema = nova pasta na raiz. Atualizar a tabela de estrutura do `README.md` ao criar pasta.
 - Contexto do projeto fica neste arquivo e no `README.md`, não em memória do agente.
+- Alterou, commita e dá push no `main` na hora, sem perguntar. Mensagem `docs: <o que mudou>` em inglês.
 
 ## BragDocument
 
