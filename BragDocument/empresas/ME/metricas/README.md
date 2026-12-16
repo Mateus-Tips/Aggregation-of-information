@@ -18,8 +18,8 @@ Atualizado em 2026-12-16. Lista completa em [`mrs.csv`](mrs.csv).
 | 2026-09 | 62 |
 | 2026-10 | 45 |
 | 2026-11 | 29 |
-| 2026-12 | 44 (36 até dia 10, mais 7 do brag em 15/12 e 1 em 16/12) |
-| **Total** | **417** |
+| 2026-12 | 45 (36 até dia 10, mais 7 do brag em 15/12 e 2 em 16/12) |
+| **Total** | **418** |
 
 ## Como foi montado
 
