@@ -1,8 +1,8 @@
 {
   "atualizado": "2026-12-17",
   "cards": [
+    ["PF-95210", "Tarefas pendentes", "[Login Hipster] Reenviar do reset de senha usa o login digitado", "2026-12-17"],
     ["PF-95164", "In Development", "[Login API/Login Hipster] Limitar tentativas nos endpoints sem login e mascarar o e-mail no reset de senha", "2026-12-16"],
-    ["PF-95163", "Code Review", "[Login Hipster/Partner Portal] Fechar /metrics para a internet, tirar v-html do Feedback e travar o lockfile no build", "2026-12-16"],
     ["PD-106323", "Tarefas pendentes", "[Partner Portal] Etapa 4: patches e minors de libs diretas e toolchain", "2026-12-16"],
     ["PD-106322", "Tarefas pendentes", "[Partner Portal] Etapa 3: glob e minimatch das ferramentas de teste via resolutions", "2026-12-16"],
     ["PD-106321", "Refinement", "[Partner Portal] Etapa 2: resolutions (instrumentation-http, uuid, cookie) e jest-junit 17", "2026-12-16"],
