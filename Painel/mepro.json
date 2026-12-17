@@ -1,8 +1,8 @@
 {
   "atualizado": "2026-12-17",
   "cards": [
-    ["PF-95164", "Tarefas pendentes", "[Médio] Rate limit nos endpoints anônimos e e-mail mascarado no reset de senha (me-login-api)", "2026-12-16"],
-    ["PF-95163", "Tarefas pendentes", "[Baixo] Hardening: /metrics sem guard, yarn install sem --frozen-lockfile e v-html no Feedback.vue", "2026-12-16"],
+    ["PF-95164", "In Development", "[Médio] Rate limit nos endpoints anônimos e e-mail mascarado no reset de senha (me-login-api)", "2026-12-16"],
+    ["PF-95163", "Code Review", "[Baixo] Hardening: /metrics sem guard, yarn install sem --frozen-lockfile e v-html no Feedback.vue", "2026-12-16"],
     ["PD-106323", "Tarefas pendentes", "[Partner Portal] Etapa 4: patches e minors de libs diretas e toolchain", "2026-12-16"],
     ["PD-106322", "Tarefas pendentes", "[Partner Portal] Etapa 3: glob e minimatch das ferramentas de teste via resolutions", "2026-12-16"],
     ["PD-106321", "Refinement", "[Partner Portal] Etapa 2: resolutions (instrumentation-http, uuid, cookie) e jest-junit 17", "2026-12-16"],
