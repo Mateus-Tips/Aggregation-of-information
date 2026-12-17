@@ -5,7 +5,7 @@
     ["PF-95163", "Tarefas pendentes", "[Baixo] Hardening: /metrics sem guard, yarn install sem --frozen-lockfile e v-html no Feedback.vue", "2026-12-16"],
     ["PD-106323", "Tarefas pendentes", "[Partner Portal] Etapa 4: patches e minors de libs diretas e toolchain", "2026-12-16"],
     ["PD-106322", "Tarefas pendentes", "[Partner Portal] Etapa 3: glob e minimatch das ferramentas de teste via resolutions", "2026-12-16"],
-    ["PD-106321", "In Development", "[Partner Portal] Etapa 2: resolutions (instrumentation-http, uuid, cookie) e jest-junit 17", "2026-12-16"],
+    ["PD-106321", "Refinement", "[Partner Portal] Etapa 2: resolutions (instrumentation-http, uuid, cookie) e jest-junit 17", "2026-12-16"],
     ["PD-106319", "Tarefas pendentes", "[Partner Portal] Atualizar dependências e corrigir vulnerabilidades", "2026-12-16"],
     ["PD-106242", "Tarefas pendentes", "[Login Hipster] Etapa 7: Nuxt 2.18.1, Vue 2.7.16 e libs de runtime", "2026-12-15"],
     ["PD-106241", "Tarefas pendentes", "[Login Hipster] Etapa 6: atualizar toolchain (Babel, Jest, Playwright, Sass)", "2026-12-15"],
