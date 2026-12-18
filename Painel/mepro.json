@@ -1,8 +1,8 @@
 {
-  "atualizado": "2026-12-17",
+  "atualizado": "2026-12-18",
   "cards": [
-    ["PF-95210", "Tarefas pendentes", "[Login Hipster] Reenviar do reset de senha usa o login digitado", "2026-12-17"],
-    ["PF-95164", "In Development", "[Login API/Login Hipster] Limitar tentativas nos endpoints sem login e mascarar o e-mail no reset de senha", "2026-12-16"],
+    ["PF-95210", "In Development", "[Login Hipster] Reenviar do reset de senha usa o login digitado", "2026-12-17"],
+    ["PF-95164", "In Development", "[Login API] Limitar tentativas nos endpoints sem login e mascarar o e-mail no reset de senha", "2026-12-16"],
     ["PD-106323", "Tarefas pendentes", "[Partner Portal] Etapa 4: patches e minors de libs diretas e toolchain", "2026-12-16"],
     ["PD-106322", "Tarefas pendentes", "[Partner Portal] Etapa 3: glob e minimatch das ferramentas de teste via resolutions", "2026-12-16"],
     ["PD-106321", "Refinement", "[Partner Portal] Etapa 2: resolutions (instrumentation-http, uuid, cookie) e jest-junit 17", "2026-12-16"],
@@ -20,7 +20,6 @@
     ["PD-105645", "Tarefas pendentes", "[Plataforma .NET] me-aspnet-extensions: gerar um swagger por versão da API (opt-in)", "2026-12-07"],
     ["PD-105514", "Tarefas pendentes", "[Farol Front] Etapa 4: resultado, plano e impressão", "2026-12-04"],
     ["PD-105513", "Code Review", "[Farol Front] Etapa 3: verificações (API key, campos obrigatórios, dicionário Protheus)", "2026-12-04"],
-    ["PD-105342", "Preparação para QA", "[SSO Hipster] Atualizar dependências e corrigir vulnerabilidades", "2026-12-02"],
     ["PD-105074", "Tarefas pendentes", "[SSO Hipster] Experimento agentic: testes, observabilidade e esteira de bots", "2026-11-30"],
     ["TASK-49978", "Tarefas pendentes", "Skills pessoais", "2026-10-16"],
     ["TASK-49234", "Selected for Development", "[Ecossistemas Agentic Loop] Agentic Loop para migração de projetos", "2026-08-20"]
