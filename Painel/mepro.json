@@ -1,6 +1,7 @@
 {
   "atualizado": "2026-12-18",
   "cards": [
+    ["PD-106426", "Tarefas pendentes", "[iPaaS Back] Reconhecer chave de fluxo já existente no novo retorno do identity", "2026-12-18"],
     ["PF-95210", "In Development", "[Login Hipster] Reenviar do reset de senha usa o login digitado", "2026-12-17"],
     ["PF-95164", "In Development", "[Login API] Limitar tentativas nos endpoints sem login e mascarar o e-mail no reset de senha", "2026-12-16"],
     ["PD-106323", "Tarefas pendentes", "[Partner Portal] Etapa 4: patches e minors de libs diretas e toolchain", "2026-12-16"],
