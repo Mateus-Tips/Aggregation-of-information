@@ -420,3 +420,4 @@ data,url,projeto,estado,titulo,cards,fonte
 2026-12-16,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/601,partner-ecosystem/partner-portal,merged,ME.PRO PD-106320 - refazer lockfile dentro da faixa e remover babel-eslint,PD-106320,brag
 2026-12-17,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/606,partner-ecosystem/partner-portal,merged,ME.PRO PF-95163 - install dependencies with frozen lockfile,PF-95163,brag
 2026-12-17,https://gitlab.miisy.me/identity/meweb/me-login-hipster/-/merge_requests/181,identity/meweb/me-login-hipster,merged,ME.PRO PF-95163 - security hardening from audit,PF-95163,brag
+2026-12-18,https://gitlab.miisy.me/identity/meweb/me-login-hipster/-/merge_requests/180,identity/meweb/me-login-hipster,merged,ME.PRO PD-106239 - refresh lockfile for in-range transitive patches,PD-106239,brag

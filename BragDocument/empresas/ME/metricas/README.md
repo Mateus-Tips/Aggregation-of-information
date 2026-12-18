@@ -1,6 +1,6 @@
 # MRs por mês
 
-Atualizado em 2026-12-17. Lista completa em [`mrs.csv`](mrs.csv).
+Atualizado em 2026-12-18. Lista completa em [`mrs.csv`](mrs.csv).
 
 | Mês | MRs |
 |-----|----:|
@@ -18,8 +18,8 @@ Atualizado em 2026-12-17. Lista completa em [`mrs.csv`](mrs.csv).
 | 2026-09 | 62 |
 | 2026-10 | 45 |
 | 2026-11 | 29 |
-| 2026-12 | 48 (36 até dia 10, mais 7 do brag em 15/12, 3 em 16/12 e 2 em 17/12) |
-| **Total** | **421** |
+| 2026-12 | 49 (36 até dia 10, mais 7 do brag em 15/12, 3 em 16/12, 2 em 17/12 e 1 em 18/12) |
+| **Total** | **422** |
 
 ## Como foi montado
 
