@@ -1,7 +1,7 @@
 {
   "atualizado": "2026-12-18",
   "cards": [
-    ["PD-106441", "Tarefas pendentes", "[GraphQL Gateway] G0 - Trocar as referências de Jira por ME Pro na documentação", "2026-12-18"],
+    ["PD-106441", "In Development", "[GraphQL Gateway] G0 - Trocar as referências de Jira por ME Pro na documentação", "2026-12-18"],
     ["PD-106440", "Tarefas pendentes", "[GraphQL Gateway] G5 - Majors pequenas de produção", "2026-12-18"],
     ["PD-106439", "Tarefas pendentes", "[GraphQL Gateway] G4 - Majors de devDependencies (fora da imagem)", "2026-12-18"],
     ["PD-106438", "Tarefas pendentes", "[GraphQL Gateway] G3 - Apollo Server 4 para 5", "2026-12-18"],
