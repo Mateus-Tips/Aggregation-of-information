@@ -22,7 +22,6 @@
     ["PF-95210", "Code Review", "[Login Hipster] Reenviar do reset de senha usa o login digitado", "2026-12-17"],
     ["PF-95164", "Code Review", "[Login API] Limitar tentativas nos endpoints sem login e mascarar o e-mail no reset de senha", "2026-12-16"],
     ["PD-106323", "Tarefas pendentes", "[Partner Portal] Etapa 4: patches e minors de libs diretas e toolchain", "2026-12-16"],
-    ["PD-106322", "Code Review", "[Partner Portal] Etapa 3: glob e minimatch das ferramentas de teste via resolutions", "2026-12-16"],
     ["PD-106319", "Tarefas pendentes", "[Partner Portal] Atualizar dependências e corrigir vulnerabilidades", "2026-12-16"],
     ["PD-106242", "In Development", "[Login Hipster] Etapa 7: Nuxt 2.18.1, Vue 2.7.16 e libs de runtime", "2026-12-15"],
     ["PD-106195", "Tarefas pendentes", "[iPaaS Dashboard] Row de integrações por workflow", "2026-12-14"],
