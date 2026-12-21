@@ -24,7 +24,7 @@ const BACKLOG = ['In Development', 'Selected for Development', 'Refinement', 'Ta
 // Preparação para QA em diante já saiu da minha mão: não aparece.
 const SAIU = ['Ready For Testing QA', 'Preparação para QA', 'Preparação para STG', 'Preparation For Production']
 // Card sem MR aberto que eu considero em draft (MR fechado, esperando validação). Tirar quando resolver.
-const DRAFT = { 'PD-105862': 'Validar com o Rafa' }
+const DRAFT = {}
 const col = ETAPAS.map(() => [])
 const comMr = new Set()
 
