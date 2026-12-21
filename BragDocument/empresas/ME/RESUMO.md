@@ -1,7 +1,5 @@
 # Brag document: como eu uso
 
-Resumo pra compartilhar com o time. O detalhe do fluxo está em [`empresas/ME/README.md`](empresas/ME/README.md).
-
 ## O que é
 
 Um registro das entregas, feito na hora em que cada task termina. Na review, em vez de lembrar do que fiz nos últimos 2 meses, eu junto o que já está escrito.
@@ -15,7 +13,7 @@ Resolve três coisas:
 ## Estrutura
 
 ```
-empresas/ME/
+ME/
 ├── _templates/       moldes de task e consolidado
 ├── tasks/            uma pasta por task concluída (README + prints)
 ├── reviews/          uma pasta por review (consolidado, roteiro, slides)
