@@ -17,7 +17,7 @@
     ["PD-106319", "Tarefas pendentes", "[Partner Portal] Atualizar dependências e corrigir vulnerabilidades", "2026-12-16"],
     ["PD-106242", "Tarefas pendentes", "[Login Hipster] Etapa 7: Nuxt 2.18.1, Vue 2.7.16 e libs de runtime", "2026-12-15"],
     ["PD-106241", "Tarefas pendentes", "[Login Hipster] Etapa 6: atualizar toolchain (Babel, Jest, Playwright, Sass)", "2026-12-15"],
-    ["PD-106240", "In Development", "[Login Hipster] Etapa 5: minors transitivos de servidor e build (só lockfile)", "2026-12-15"],
+    ["PD-106240", "Code Review", "[Login Hipster] Etapa 5: minors transitivos de servidor e build (só lockfile)", "2026-12-15"],
     ["PD-106195", "Tarefas pendentes", "[iPaaS Dashboard] Row de integrações por workflow", "2026-12-14"],
     ["PD-106194", "Code Review", "[iPaaS Back] Métricas de ativação e execução de flow por workflow", "2026-12-14"],
     ["PD-106193", "Backlog de Produtos", "[Ecossistemas] Visão de integrações por workflow no iPaaS", "2026-12-14"],
