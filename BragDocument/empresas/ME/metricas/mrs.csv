@@ -421,3 +421,8 @@ data,url,projeto,estado,titulo,cards,fonte
 2026-12-17,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/606,partner-ecosystem/partner-portal,merged,ME.PRO PF-95163 - install dependencies with frozen lockfile,PF-95163,brag
 2026-12-17,https://gitlab.miisy.me/identity/meweb/me-login-hipster/-/merge_requests/181,identity/meweb/me-login-hipster,merged,ME.PRO PF-95163 - security hardening from audit,PF-95163,brag
 2026-12-18,https://gitlab.miisy.me/identity/meweb/me-login-hipster/-/merge_requests/180,identity/meweb/me-login-hipster,merged,ME.PRO PD-106239 - refresh lockfile for in-range transitive patches,PD-106239,brag
+2026-12-21,https://gitlab.miisy.me/meweb/api/graphql-gateway/-/merge_requests/11,meweb/api/graphql-gateway,merged,ME.PRO PD-106441 - troca a regra de commit do Jira pelo formato do ME Pro,PD-106441,brag
+2026-12-21,https://gitlab.miisy.me/partner-ecosystem/integration-hub/-/merge_requests/370,partner-ecosystem/integration-hub,merged,ME.PRO PD-106426 - accept the renamed identity duplicate key error,PD-106426,brag
+2026-12-21,https://gitlab.miisy.me/identity/meweb/me-login-hipster/-/merge_requests/183,identity/meweb/me-login-hipster,merged,ME.PRO PD-106240 - refresh lockfile for vulnerable transitive minors,PD-106240,brag
+2026-12-21,https://gitlab.miisy.me/observability/dashboards/-/merge_requests/193,observability/dashboards,merged,ME.PRO PD-105862 - Dashboard do SSO Hipster,PD-105862,brag
+2026-12-21,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/616,partner-ecosystem/partner-portal,merged,"ME.PRO PD-106321 - resolutions de instrumentation-http, uuid e cookie e jest-junit 17",PD-106321,brag
