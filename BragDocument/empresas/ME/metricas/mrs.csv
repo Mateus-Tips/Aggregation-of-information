@@ -426,3 +426,4 @@ data,url,projeto,estado,titulo,cards,fonte
 2026-12-21,https://gitlab.miisy.me/identity/meweb/me-login-hipster/-/merge_requests/183,identity/meweb/me-login-hipster,merged,ME.PRO PD-106240 - refresh lockfile for vulnerable transitive minors,PD-106240,brag
 2026-12-21,https://gitlab.miisy.me/observability/dashboards/-/merge_requests/193,observability/dashboards,merged,ME.PRO PD-105862 - Dashboard do SSO Hipster,PD-105862,brag
 2026-12-21,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/616,partner-ecosystem/partner-portal,merged,"ME.PRO PD-106321 - resolutions de instrumentation-http, uuid e cookie e jest-junit 17",PD-106321,brag
+2026-12-21,https://gitlab.miisy.me/identity/meweb/me-login-hipster/-/merge_requests/187,identity/meweb/me-login-hipster,merged,"ME.PRO PD-106241 - update babel, jest, playwright and sass within their major",PD-106241,brag
