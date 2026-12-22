@@ -31,5 +31,8 @@ me-login-hipster: `package.json` e `yarn.lock`
 ## Resultado / impacto
 `yarn audit --summary` (low/moderate/high/critical): 36/107/91/2 (236) antes e 24/89/91/2 (206) depois. Nenhum alerta sobra em `@babel/*`, Jest, Playwright ou Sass. `yarn install --frozen-lockfile`, `yarn eslint`, `yarn test` (36 suítes, 413 testes), `yarn build` e `yarn test:e2e` (68 testes) passam. O Sass novo mostra avisos de depreciação no build (API JS antiga do sass-loader 10 e `@import` no `main.scss`); trocar para `@use` e para o sass-loader novo fica para uma etapa com troca de major.
 
+## Relacionada
+Próxima etapa: [PD-106242](../2026-12-22_PD-106242_runtime-login-hipster/README.md).
+
 ## Imagens
 Prints no [MR !187](https://gitlab.miisy.me/identity/meweb/me-login-hipster/-/merge_requests/187): sem mudança visual, só dependências.
