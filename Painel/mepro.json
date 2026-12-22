@@ -15,7 +15,7 @@
     ["PD-106439", "Tarefas pendentes", "[GraphQL Gateway] Etapa 5: majors de devDependencies (fora da imagem)", "2026-12-18"],
     ["PD-106438", "Tarefas pendentes", "[GraphQL Gateway] Etapa 4: Apollo Server 4 para 5", "2026-12-18"],
     ["PD-106437", "Tarefas pendentes", "[GraphQL Gateway] Etapa 3: atualizar o yarn.lock dentro dos ranges atuais", "2026-12-18"],
-    ["PD-106436", "In Development", "[GraphQL Gateway] Etapa 2: limpar o package.json (sem efeito em runtime)", "2026-12-18"],
+    ["PD-106436", "Code Review", "[GraphQL Gateway] Etapa 2: limpar o package.json (sem efeito em runtime)", "2026-12-18"],
     ["PD-106435", "Tarefas pendentes", "graphql-gateway: atualização de dependências e correção de vulnerabilidades", "2026-12-18"],
     ["PF-95210", "Code Review", "[Login Hipster] Reenviar do reset de senha usa o login digitado", "2026-12-17"],
     ["PF-95164", "Code Review", "[Login API] Limitar tentativas nos endpoints sem login e mascarar o e-mail no reset de senha", "2026-12-16"],
