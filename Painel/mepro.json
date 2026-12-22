@@ -27,7 +27,7 @@
     ["PD-105797", "Em Andamento", "[Login Hipster] Atualizar dependências e corrigir vulnerabilidades", "2026-12-09"],
     ["PD-105780", "Tarefas pendentes", "[iPaaS Front] Padronizar comentários de código do partner-portal", "2026-12-09"],
     ["PD-105645", "Tarefas pendentes", "[Plataforma .NET] me-aspnet-extensions: gerar um swagger por versão da API (opt-in)", "2026-12-07"],
-    ["PD-105514", "Tarefas pendentes", "[Farol Front] Etapa 4: resultado, plano e impressão", "2026-12-04"],
+    ["PD-105514", "Code Review", "[Farol Front] Etapa 4: resultado, plano e impressão", "2026-12-04"],
     ["PD-105074", "Tarefas pendentes", "[SSO Hipster] Experimento agentic: testes, observabilidade e esteira de bots", "2026-11-30"],
     ["TASK-49978", "Tarefas pendentes", "Skills pessoais", "2026-10-16"],
     ["TASK-49234", "Selected for Development", "[Ecossistemas Agentic Loop] Agentic Loop para migração de projetos", "2026-08-20"]
