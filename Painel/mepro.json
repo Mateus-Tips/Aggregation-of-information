@@ -7,7 +7,7 @@
     ["PD-106596", "Tarefas pendentes", "[Partner Portal] Etapa 7: port dos .vue por domínio", "2026-12-21"],
     ["PD-106595", "Tarefas pendentes", "[Partner Portal] Etapa 6: shell (layouts, header e navegação)", "2026-12-21"],
     ["PD-106594", "Tarefas pendentes", "[Partner Portal] Etapa 5: componentes Me* e utilitários do Bootstrap", "2026-12-21"],
-    ["PD-106593", "Tarefas pendentes", "[Partner Portal] Etapa 4: plugins de compatibilidade e store em Pinia", "2026-12-21"],
+    ["PD-106593", "In Development", "[Partner Portal] Etapa 4: plugins de compatibilidade e store em Pinia", "2026-12-21"],
     ["PD-106592", "In Development", "[Partner Portal] Etapa 3: login com sessão no servidor", "2026-12-21"],
     ["PD-106589", "Em Andamento", "[Partner Portal] Migração Nuxt 4 / Vue 3", "2026-12-21"],
     ["PD-106571", "Code Review", "[Partner Portal] Atualizar fixtures de contrato das APIs com a spec do developer.me.com.br", "2026-12-21"],
