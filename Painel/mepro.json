@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-21",
+  "atualizado": "2026-12-22",
   "cards": [
     ["PD-106598", "Tarefas pendentes", "[Partner Portal] Etapa 9: ADR, docs, helm e virada", "2026-12-21"],
     ["PD-106597", "Tarefas pendentes", "[Partner Portal] Etapa 8: E2E e varredura final", "2026-12-21"],
@@ -7,9 +7,7 @@
     ["PD-106595", "Tarefas pendentes", "[Partner Portal] Etapa 6: shell (layouts, header e navegação)", "2026-12-21"],
     ["PD-106594", "Tarefas pendentes", "[Partner Portal] Etapa 5: componentes Me* e utilitários do Bootstrap", "2026-12-21"],
     ["PD-106593", "Tarefas pendentes", "[Partner Portal] Etapa 4: plugins de compatibilidade e store em Pinia", "2026-12-21"],
-    ["PD-106592", "Tarefas pendentes", "[Partner Portal] Etapa 3: login com sessão no servidor", "2026-12-21"],
-    ["PD-106591", "Tarefas pendentes", "[Partner Portal] Etapa 2: BFF Express dentro do Nitro", "2026-12-21"],
-    ["PD-106590", "In Development", "[Partner Portal] Etapa 1: esqueleto Nuxt 4, pipeline e runtime config", "2026-12-21"],
+    ["PD-106592", "In Development", "[Partner Portal] Etapa 3: login com sessão no servidor", "2026-12-21"],
     ["PD-106589", "Em Andamento", "[Partner Portal] Migração Nuxt 4 / Vue 3", "2026-12-21"],
     ["PD-106571", "In Development", "[Partner Portal] Atualizar fixtures de contrato das APIs com a spec do developer.me.com.br", "2026-12-21"],
     ["PD-106441", "Code Review", "[GraphQL Gateway] Etapa 1: trocar a regra de commit do Jira pelo formato do ME Pro no AGENTS.md", "2026-12-18"],
