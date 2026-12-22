@@ -434,3 +434,5 @@ data,url,projeto,estado,titulo,cards,fonte
 2026-12-22,https://gitlab.miisy.me/partner-ecosystem/integration-hub/-/merge_requests/363,partner-ecosystem/integration-hub,merged,ME.PRO PD-106194 - flow activation and execution counters per tenant,PD-106194,brag
 2026-12-22,https://gitlab.miisy.me/identity/meweb/me-login-hipster/-/merge_requests/188,identity/meweb/me-login-hipster,merged,"ME.PRO PD-106242 - update nuxt to 2.18.1, vue to 2.7.16 and the runtime libs",PD-106242,brag
 2026-12-22,https://gitlab.miisy.me/meweb/api/graphql-gateway/-/merge_requests/13,meweb/api/graphql-gateway,merged,ME.PRO PD-106436 - move o eslint para devDependencies, remove pacotes sem uso e declara express e body-parser,PD-106436,brag
+2026-12-22,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/622,partner-ecosystem/partner-portal,merged,ME.PRO PD-106592 - move login to a server-side session,PD-106592,brag
+2026-12-22,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/625,partner-ecosystem/partner-portal,merged,ME.PRO PD-106593 - add the nuxt 4 compatibility plugins,PD-106593,brag
