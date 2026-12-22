@@ -436,3 +436,5 @@ data,url,projeto,estado,titulo,cards,fonte
 2026-12-22,https://gitlab.miisy.me/meweb/api/graphql-gateway/-/merge_requests/13,meweb/api/graphql-gateway,merged,ME.PRO PD-106436 - move o eslint para devDependencies, remove pacotes sem uso e declara express e body-parser,PD-106436,brag
 2026-12-22,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/622,partner-ecosystem/partner-portal,merged,ME.PRO PD-106592 - move login to a server-side session,PD-106592,brag
 2026-12-22,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/625,partner-ecosystem/partner-portal,merged,ME.PRO PD-106593 - add the nuxt 4 compatibility plugins,PD-106593,brag
+2026-12-22,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/618,partner-ecosystem/partner-portal,merged,ME.PRO PD-106571 - fixtures de contrato das APIs com a spec publicada,PD-106571,brag
+2026-12-22,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/626,partner-ecosystem/partner-portal,merged,ME.PRO PD-106594 - port the me-toolkit components to nuxt ui,PD-106594,brag

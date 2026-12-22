@@ -29,7 +29,7 @@ Etapa 3 do [PD-106319](https://me.pro.mercadoe.rocks/pd-106319), depois da [PD-1
 partner-portal: `package.json`, `yarn.lock`
 
 ## Resultado / impacto
-`yarn audit`: de 70 para 59 alertas (9 LOW, 46 MODERATE, 4 HIGH). `yarn test` (373 suítes, 6923 testes) e `yarn build` passam. Os 4 High e os Moderate restantes vêm do Nuxt 2 / webpack 4 e só saem com upgrade de major. O `yarn contract:check` aponta 8 diferenças entre as fixtures e a spec de developer.me.com.br, as mesmas da develop; a correção está no [PD-106571](https://me.pro.mercadoe.rocks/pd-106571).
+`yarn audit`: de 70 para 59 alertas (9 LOW, 46 MODERATE, 4 HIGH). `yarn test` (373 suítes, 6923 testes) e `yarn build` passam. Os 4 High e os Moderate restantes vêm do Nuxt 2 / webpack 4 e só saem com upgrade de major. O `yarn contract:check` aponta 8 diferenças entre as fixtures e a spec de developer.me.com.br, as mesmas da develop; a correção está na [PD-106571](../2026-12-22_PD-106571_fixtures-contrato-apis-partner-portal/README.md).
 
 ## Imagens
 Sem prints: sem mudança visual.
