@@ -18,7 +18,7 @@
     ["PD-106193", "Backlog de Produtos", "[Ecossistemas] Visão de integrações por workflow no iPaaS", "2026-12-14"],
     ["PD-105862", "Code Review", "[SSO Hipster] B7 - Dashboard Grafana local", "2026-12-10"],
     ["PD-105797", "Em Andamento", "[Login Hipster] Atualizar dependências e corrigir vulnerabilidades", "2026-12-09"],
-    ["PD-105780", "Tarefas pendentes", "[iPaaS Front] Padronizar comentários de código do partner-portal", "2026-12-09"],
+    ["PD-105780", "In Development", "[iPaaS Front] Remover comentários de código do partner-portal e barrar no lint", "2026-12-09"],
     ["PD-105645", "Tarefas pendentes", "[Plataforma .NET] me-aspnet-extensions: gerar um swagger por versão da API (opt-in)", "2026-12-07"],
     ["PD-105514", "Code Review", "[Farol Front] Etapa 4: resultado, plano e impressão", "2026-12-04"],
     ["PD-105074", "Tarefas pendentes", "[SSO Hipster] Experimento agentic: testes, observabilidade e esteira de bots", "2026-11-30"],
