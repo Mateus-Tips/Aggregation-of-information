@@ -1,8 +1,7 @@
 {
   "atualizado": "2026-12-23",
   "cards": [
-    ["PD-106741", "In Development", "[Login Hipster] Etapa 8: forçar tar, defu, serialize-javascript e http-proxy-middleware corrigidos", "2026-12-23"],
-    ["PD-106740", "Code Review", "[SSO Hipster] Etapa 6: forçar tar, defu, serialize-javascript e http-proxy-middleware corrigidos", "2026-12-23"],
+    ["PD-106741", "Code Review", "[Login Hipster] Etapa 8: forçar tar, defu, serialize-javascript e http-proxy-middleware corrigidos", "2026-12-23"],
     ["PD-106697", "Code Review", "[SSO Hipster] Corrigir o p75 dos Web Vitals no dashboard do Login Hipster", "2026-12-22"],
     ["PD-106696", "Code Review", "[SSO Hipster] Corrigir perda de edição, limpar autenticação e texto em inglês", "2026-12-22"],
     ["PD-106643", "Code Review", "[SSO Hipster] Ambiente da observabilidade no Helm", "2026-12-22"],
