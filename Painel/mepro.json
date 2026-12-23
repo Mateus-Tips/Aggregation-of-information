@@ -1,6 +1,8 @@
 {
   "atualizado": "2026-12-23",
   "cards": [
+    ["PD-106805", "Tarefas pendentes", "[iPaaS Front] Mostrar o foco do teclado nos botões do partner-portal", "2026-12-23"],
+    ["PD-106804", "Tarefas pendentes", "[iPaaS Front] Tornar explícitas as regras de segurança e contrato do BFF", "2026-12-23"],
     ["PD-106793", "Code Review", "[Helm] Variáveis do Partner Portal em Nuxt 4", "2026-12-23"],
     ["PD-106741", "Code Review", "[Login Hipster] Etapa 8: forçar tar, defu, serialize-javascript e http-proxy-middleware corrigidos", "2026-12-23"],
     ["PD-106697", "Code Review", "[SSO Hipster] Corrigir o p75 dos Web Vitals no dashboard do Login Hipster", "2026-12-22"],
@@ -18,7 +20,6 @@
     ["PD-106193", "Backlog de Produtos", "[Ecossistemas] Visão de integrações por workflow no iPaaS", "2026-12-14"],
     ["PD-105862", "Code Review", "[SSO Hipster] B7 - Dashboard Grafana local", "2026-12-10"],
     ["PD-105797", "Em Andamento", "[Login Hipster] Atualizar dependências e corrigir vulnerabilidades", "2026-12-09"],
-    ["PD-105780", "In Development", "[iPaaS Front] Remover comentários de código do partner-portal e barrar no lint", "2026-12-09"],
     ["PD-105645", "Tarefas pendentes", "[Plataforma .NET] me-aspnet-extensions: gerar um swagger por versão da API (opt-in)", "2026-12-07"],
     ["PD-105514", "Code Review", "[Farol Front] Etapa 4: resultado, plano e impressão", "2026-12-04"],
     ["PD-105074", "Tarefas pendentes", "[SSO Hipster] Experimento agentic: testes, observabilidade e esteira de bots", "2026-11-30"],

@@ -444,3 +444,4 @@ data,url,projeto,estado,titulo,cards,fonte
 2026-12-23,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/629,partner-ecosystem/partner-portal,merged,ME.PRO PD-106596 - Port the remaining pages to Nuxt 4 and Vue 3,PD-106596,brag
 2026-12-23,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/631,partner-ecosystem/partner-portal,merged,ME.PRO PD-106597 - e2e on the cookie session and final sweep,PD-106597,brag
 2026-12-23,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/632,partner-ecosystem/partner-portal,merged,ME.PRO PD-106598 - document the nuxt 4 migration and check the settings at boot,PD-106598,brag
+2026-12-23,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/634,partner-ecosystem/partner-portal,merged,ME.PRO PD-105780 - remove code comments and forbid them in the lint,PD-105780,brag
