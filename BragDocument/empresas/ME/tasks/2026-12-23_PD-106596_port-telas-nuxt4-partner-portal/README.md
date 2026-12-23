@@ -38,7 +38,7 @@ Lint sem pendências e suíte completa verde: 448 arquivos, 8.112 testes. Compar
 Limites e pendências:
 - Não rodaram os E2E com login real; os cenários foram feitos com API simulada.
 - Limites da sessão, aceitos pelo usuário e que entram na ADR da etapa 9: se a resposta atrasada for a da própria troca e houver logout nesse intervalo, a sessão ainda volta; duas respostas atrasadas de gerações diferentes, com 200 organizações, passam do limite de cabeçalho do Node (HTTP 431).
-- Fora do escopo: tema escuro, zoom e os 6 idiomas na tela (etapa 8, [PD-106597](https://me.pro.mercadoe.rocks/pd-106597)); virada e deploy (etapa 9, [PD-106598](https://me.pro.mercadoe.rocks/pd-106598)).
+- Fora do escopo: tema escuro, zoom e os 6 idiomas na tela (etapa 8, [PD-106597](../2026-12-23_PD-106597_e2e-sessao-cookie-varredura-final-partner-portal/README.md)); virada e deploy (etapa 9, [PD-106598](https://me.pro.mercadoe.rocks/pd-106598)).
 - Depende de: no deploy da etapa 9, o Helm precisa de `NUXT_PUBLIC_INTEGRATION_PUBLIC_API_BASE_URL` com o valor de `PORTAL_PUBLIC_GATEWAY_API`.
 
 ## Imagens
