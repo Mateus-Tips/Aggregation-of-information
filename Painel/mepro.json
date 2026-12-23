@@ -2,11 +2,11 @@
   "atualizado": "2026-12-23",
   "cards": [
     ["PD-106697", "In Development", "[SSO Hipster] Corrigir o p75 dos Web Vitals no dashboard do Login Hipster", "2026-12-22"],
-    ["PD-106696", "In Development", "[SSO Hipster] Corrigir perda de edição, limpar autenticação e texto em inglês", "2026-12-22"],
+    ["PD-106696", "Code Review", "[SSO Hipster] Corrigir perda de edição, limpar autenticação e texto em inglês", "2026-12-22"],
     ["PD-106643", "Code Review", "[SSO Hipster] Ambiente da observabilidade no Helm", "2026-12-22"],
     ["PD-106598", "Tarefas pendentes", "[Partner Portal] Etapa 9: ADR, docs, helm e virada", "2026-12-21"],
     ["PD-106597", "Tarefas pendentes", "[Partner Portal] Etapa 8: E2E e varredura final", "2026-12-21"],
-    ["PD-106596", "Tarefas pendentes", "[Partner Portal] Etapa 7: port dos .vue por domínio", "2026-12-21"],
+    ["PD-106596", "In Development", "[Partner Portal] Etapa 7: port dos .vue por domínio", "2026-12-21"],
     ["PD-106589", "Em Andamento", "[Partner Portal] Migração Nuxt 4 / Vue 3", "2026-12-21"],
     ["PD-106440", "Tarefas pendentes", "[GraphQL Gateway] Etapa 6: majors pequenas de produção", "2026-12-18"],
     ["PD-106439", "Tarefas pendentes", "[GraphQL Gateway] Etapa 5: majors de devDependencies (fora da imagem)", "2026-12-18"],
