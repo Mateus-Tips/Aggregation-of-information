@@ -1,8 +1,8 @@
 {
   "atualizado": "2026-12-28",
   "cards": [
-    ["PD-106930", "Tarefas pendentes", "[Partner Portal] TypeScript etapa 4: servidor (BFF e Nitro)", "2026-12-28"],
-    ["PD-106929", "In Development", "[Partner Portal] TypeScript etapa 3: services, stores, plugins e middleware", "2026-12-28"],
+    ["PD-106930", "In Development", "[Partner Portal] TypeScript etapa 4: servidor (BFF e Nitro)", "2026-12-28"],
+    ["PD-106929", "Code Review", "[Partner Portal] TypeScript etapa 3: services, stores, plugins e middleware", "2026-12-28"],
     ["PD-106928", "Code Review", "[Partner Portal] TypeScript etapa 2: utils, constants e enums", "2026-12-28"],
     ["PD-106926", "Tarefas pendentes", "[Partner Portal] Telas para Composition API em TypeScript", "2026-12-28"],
     ["PD-106925", "In Development", "[Partner Portal] Arquivos JavaScript para TypeScript", "2026-12-28"],
