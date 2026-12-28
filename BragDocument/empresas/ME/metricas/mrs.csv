@@ -457,3 +457,6 @@ data,url,projeto,estado,titulo,cards,fonte
 2026-12-28,https://gitlab.miisy.me/meweb/api/graphql-gateway/-/merge_requests/14,meweb/api/graphql-gateway,merged,ME.PRO PD-106437 - atualiza o yarn.lock dentro dos ranges atuais,PD-106437,brag
 2026-12-28,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/639,partner-ecosystem/partner-portal,merged,ME.PRO PD-106925 - convert the javascript files to typescript,PD-106925,brag
 2026-12-28,https://gitlab.miisy.me/identity/meweb/me-login-hipster/-/merge_requests/189,identity/meweb/me-login-hipster,merged,"ME.PRO PD-106741 - force patched transitive dependencies",PD-106741,brag
+2026-12-28,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/643,partner-ecosystem/partner-portal,merged,ME.PRO PD-106950 - add the composables base and convert the common components to script setup,PD-106950,brag
+2026-12-28,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/644,partner-ecosystem/partner-portal,merged,ME.PRO PD-106951 - convert the organization webhook migration and dashboard screens to script setup,PD-106951,brag
+2026-12-28,https://gitlab.miisy.me/meweb/api/graphql-gateway/-/merge_requests/15,meweb/api/graphql-gateway,merged,ME.PRO PD-106438 - atualiza o Apollo Server para a versão 5,PD-106438,brag

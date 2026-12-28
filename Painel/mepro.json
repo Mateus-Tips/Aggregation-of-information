@@ -3,10 +3,8 @@
   "cards": [
     ["PD-106955", "Tarefas pendentes", "[Partner Portal] Composition API etapa 6: fechamento", "2026-12-28"],
     ["PD-106954", "Tarefas pendentes", "[Partner Portal] Composition API etapa 5: assistente de integrações", "2026-12-28"],
-    ["PD-106953", "Tarefas pendentes", "[Partner Portal] Composition API etapa 4: integrações e conectores", "2026-12-28"],
+    ["PD-106953", "In Development", "[Partner Portal] Composition API etapa 4: integrações e conectores", "2026-12-28"],
     ["PD-106952", "In Development", "[Partner Portal] Composition API etapa 3: monitoramento", "2026-12-28"],
-    ["PD-106951", "In Development", "[Partner Portal] Composition API etapa 2: organizações, API Keys, usuários, migrações, webhooks e dashboard", "2026-12-28"],
-    ["PD-106950", "Code Review", "[Partner Portal] Composition API etapa 1: base e componentes comuns", "2026-12-28"],
     ["PD-106926", "In Development", "[Partner Portal] Telas para Composition API em TypeScript", "2026-12-28"],
     ["PD-106805", "Tarefas pendentes", "[iPaaS Front] Mostrar o foco do teclado nos botões do partner-portal", "2026-12-23"],
     ["PD-106804", "Tarefas pendentes", "[iPaaS Front] Tornar explícitas as regras de segurança e contrato do BFF", "2026-12-23"],
