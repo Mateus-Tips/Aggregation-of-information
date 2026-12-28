@@ -451,4 +451,7 @@ data,url,projeto,estado,titulo,cards,fonte
 2026-12-28,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/633,partner-ecosystem/partner-portal,merged,ME.PRO PD-106589 - migrate the partner portal to nuxt 4 and vue 3,PD-106589,brag
 2026-12-28,https://gitlab.miisy.me/devops/helm/plataforma/partner-portal/-/merge_requests/92,devops/helm/plataforma/partner-portal,merged,ME.PRO PD-106793 - add the partner portal nuxt 4 variables,PD-106793,brag
 2026-12-28,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/635,partner-ecosystem/partner-portal,merged,ME.PRO PD-106927 - add typescript support to the portal,PD-106927,brag
+2026-12-28,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/636,partner-ecosystem/partner-portal,merged,"ME.PRO PD-106928 - convert utils, constants and enums to typescript",PD-106928,brag
+2026-12-28,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/637,partner-ecosystem/partner-portal,merged,"ME.PRO PD-106929 - convert services, stores and plugins to typescript",PD-106929,brag
+2026-12-28,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/638,partner-ecosystem/partner-portal,merged,"ME.PRO PD-106930 - convert the bff, the server and the modules to typescript",PD-106930,brag
 2026-12-28,https://gitlab.miisy.me/meweb/api/graphql-gateway/-/merge_requests/14,meweb/api/graphql-gateway,merged,ME.PRO PD-106437 - atualiza o yarn.lock dentro dos ranges atuais,PD-106437,brag

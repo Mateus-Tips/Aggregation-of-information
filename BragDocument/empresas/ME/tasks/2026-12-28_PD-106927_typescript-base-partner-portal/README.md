@@ -18,7 +18,7 @@ Deixei o partner-portal pronto para receber TypeScript, com `.js` e `.ts` conviv
 O portal só tinha JavaScript. A etapa Typecheck do Jenkins estava desligada e lint, testes, cobertura e `contract:check` não liam `.ts`.
 
 ## Por que
-Etapa 1 da conversão para TypeScript (card pai [PD-106925](https://me.pro.mercadoe.rocks/pd-106925)). As etapas seguintes (PD-106928, PD-106929 e PD-106930) convertem as pastas. Vem depois da [migração para Nuxt 4 e Vue 3](../2026-12-28_PD-106589_migracao-nuxt4-vue3-partner-portal/README.md).
+Etapa 1 da conversão para TypeScript (card pai [PD-106925](https://me.pro.mercadoe.rocks/pd-106925)). As etapas seguintes ([PD-106928](../2026-12-28_PD-106928_typescript-utils-constants-enums-partner-portal/README.md), [PD-106929](../2026-12-28_PD-106929_typescript-services-stores-plugins-partner-portal/README.md) e [PD-106930](../2026-12-28_PD-106930_typescript-bff-servidor-modulos-partner-portal/README.md)) convertem as pastas. Vem depois da [migração para Nuxt 4 e Vue 3](../2026-12-28_PD-106589_migracao-nuxt4-vue3-partner-portal/README.md).
 
 ## Como
 - **Tipos:** `tsconfig.json` aponta para as configs que o Nuxt gera em `.nuxt/` (modo `strict`, JavaScript aceito e não conferido). Script novo `yarn typecheck`.
