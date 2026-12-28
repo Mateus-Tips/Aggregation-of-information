@@ -35,4 +35,4 @@ partner-portal: `server/utils`, `server/plugins`, `/healthz`, ADR, `.env.example
 Subida do `.output` testada completa, sem `PORTAL_USER_GRPC`, sem `PORTAL_WORKFLOW_GRPC`, sem `NUXT_OIDC_ENC_KEY` e sem `PORTAL_AUTH_SECRET`: só a completa respondeu 200 em `/healthz`, as outras encerraram com código 1. Em Linux com limite de 256 MiB: 120 MiB depois de subir e 140 MiB após 1.800 requisições, sem usuários reais. 8.118 testes passando, build ok e E2E simulado 33/33 sobre o `.output`.
 
 Pendências:
-- As variáveis do Helm estão em devops/helm/plataforma/partner-portal!92 ([PD-106793](https://me.pro.mercadoe.rocks/pd-106793)), que precisa estar selado, mergeado e publicado antes do MR final para a `develop` (!633).
+- As variáveis do Helm estão em devops/helm/plataforma/partner-portal!92 ([PD-106793](https://me.pro.mercadoe.rocks/pd-106793)), que precisava estar selado, mergeado e publicado antes do MR final para a `develop` (!633). Os dois mergearam em 2026-12-28, ver [PD-106589](../2026-12-28_PD-106589_migracao-nuxt4-vue3-partner-portal/README.md).

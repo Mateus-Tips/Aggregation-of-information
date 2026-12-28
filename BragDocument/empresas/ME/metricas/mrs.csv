@@ -448,3 +448,5 @@ data,url,projeto,estado,titulo,cards,fonte
 2026-12-28,https://gitlab.miisy.me/identity/meweb/me-sso-hipster/-/merge_requests/96,identity/meweb/me-sso-hipster,merged,ME.PRO PD-106696 - fix sso toggle losing fields and clearing auth method,PD-106696,brag
 2026-12-28,https://gitlab.miisy.me/observability/dashboards/-/merge_requests/195,observability/dashboards,merged,ME.PRO PD-106195 - iPaaS usage by workflow,PD-106195,brag
 2026-12-28,https://gitlab.miisy.me/observability/dashboards/-/merge_requests/194,observability/dashboards,merged,ME.PRO PD-106697 - calcula o p75 dos Web Vitals do Login Hipster por serviço,PD-106697,brag
+2026-12-28,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/633,partner-ecosystem/partner-portal,merged,ME.PRO PD-106589 - migrate the partner portal to nuxt 4 and vue 3,PD-106589,brag
+2026-12-28,https://gitlab.miisy.me/devops/helm/plataforma/partner-portal/-/merge_requests/92,devops/helm/plataforma/partner-portal,merged,ME.PRO PD-106793 - add the partner portal nuxt 4 variables,PD-106793,brag
