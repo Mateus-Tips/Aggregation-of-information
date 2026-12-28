@@ -18,7 +18,7 @@ O integration-hub passou a contar ativações e execuções de flow por workflow
 Não havia como saber quais workflows usam o iPaaS, com quais documentos e ERPs, e quanto cada um executa.
 
 ## Por que
-O Eric (PO) pediu essa visão no dashboard do Partner Portal. Este MR é o lado do Hub, do card [PD-106193](https://me.pro.mercadoe.rocks/pd-106193). O painel fica no [PD-106195](https://me.pro.mercadoe.rocks/pd-106195), em outro MR no repo de dashboards.
+O Eric (PO) pediu essa visão no dashboard do Partner Portal. Este MR é o lado do Hub, do card [PD-106193](https://me.pro.mercadoe.rocks/pd-106193). O painel fica na [PD-106195](../2026-12-28_PD-106195_uso-ipaas-por-workflow-dashboard-partner-portal/README.md), em outro MR no repo de dashboards (!195, mergeado em 2026-12-28).
 
 ## Como
 - **`integration_flow_activations`:** contador (meter `ME.IntegrationHub.Flows`) somado em `ActivateFlowHandler` depois que o flow é gravado. Labels `flow.tenant_id`, `flow.document_type`, `flow.direction` e `flow.erp`. Documento ou ERP não definido entra como `unknown`.
