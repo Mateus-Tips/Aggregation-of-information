@@ -1,12 +1,15 @@
 {
   "atualizado": "2026-12-28",
   "cards": [
+    ["PD-106930", "Tarefas pendentes", "[Partner Portal] TypeScript etapa 4: servidor (BFF e Nitro)", "2026-12-28"],
+    ["PD-106929", "Tarefas pendentes", "[Partner Portal] TypeScript etapa 3: services, stores, plugins e middleware", "2026-12-28"],
+    ["PD-106928", "In Development", "[Partner Portal] TypeScript etapa 2: utils, constants e enums", "2026-12-28"],
+    ["PD-106926", "Tarefas pendentes", "[Partner Portal] Telas para Composition API em TypeScript", "2026-12-28"],
+    ["PD-106925", "In Development", "[Partner Portal] Arquivos JavaScript para TypeScript", "2026-12-28"],
     ["PD-106805", "Tarefas pendentes", "[iPaaS Front] Mostrar o foco do teclado nos botões do partner-portal", "2026-12-23"],
     ["PD-106804", "Tarefas pendentes", "[iPaaS Front] Tornar explícitas as regras de segurança e contrato do BFF", "2026-12-23"],
     ["PD-106793", "Code Review", "[Helm] Variáveis do Partner Portal em Nuxt 4", "2026-12-23"],
     ["PD-106741", "Code Review", "[Login Hipster] Etapa 8: forçar tar, defu, serialize-javascript e http-proxy-middleware corrigidos", "2026-12-23"],
-    ["PD-106697", "Code Review", "[SSO Hipster] Corrigir o p75 dos Web Vitals no dashboard do Login Hipster", "2026-12-22"],
-    ["PD-106643", "Code Review", "[SSO Hipster] Ambiente da observabilidade no Helm", "2026-12-22"],
     ["PD-106589", "Code Review", "[Partner Portal] Migração Nuxt 4 / Vue 3", "2026-12-21"],
     ["PD-106440", "Tarefas pendentes", "[GraphQL Gateway] Etapa 6: majors pequenas de produção", "2026-12-18"],
     ["PD-106439", "Tarefas pendentes", "[GraphQL Gateway] Etapa 5: majors de devDependencies (fora da imagem)", "2026-12-18"],
