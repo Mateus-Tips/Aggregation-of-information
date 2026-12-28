@@ -18,7 +18,7 @@ Forcei por `resolutions` versões corrigidas de `tar`, `defu`, `serialize-javasc
 O Atlas apontava vulnerabilidades em dependências transitivas do SSO Hipster, incluindo uma crítica no `tar` (CVE-2026-59873) com prazo vencido.
 
 ## Por que
-É a etapa 6 da [PD-105342](https://me.pro.mercadoe.rocks/pd-105342), a limpeza de dependências do SSO Hipster. A etapa anterior foi a [PD-106264](../2026-12-16_PD-106264_tmp-patches-sso-hipster/README.md). O mesmo ajuste no Login Hipster é a PD-106741 (me-login-hipster !189, ainda aberto). O projeto migra para Vue 3 / Nuxt 4 em breve, então entrou só o que dá para corrigir com segurança no Nuxt 2.
+É a etapa 6 da [PD-105342](https://me.pro.mercadoe.rocks/pd-105342), a limpeza de dependências do SSO Hipster. A etapa anterior foi a [PD-106264](../2026-12-16_PD-106264_tmp-patches-sso-hipster/README.md). O mesmo ajuste no Login Hipster é a [PD-106741](../2026-12-28_PD-106741_resolutions-tar-defu-login-hipster/README.md) (me-login-hipster !189, mergeado em 2026-12-28). O projeto migra para Vue 3 / Nuxt 4 em breve, então entrou só o que dá para corrigir com segurança no Nuxt 2.
 
 ## Como
 - **`package.json` (`resolutions`):** `tar` ^8.0.2, `defu` ^6.1.7, `serialize-javascript` ^7.1.6 e `http-proxy-middleware` ^2.0.12.
