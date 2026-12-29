@@ -1,13 +1,12 @@
 {
   "atualizado": "2026-12-29",
   "cards": [
-    ["PD-106955", "In Development", "[Partner Portal] Composition API etapa 6: fechamento", "2026-12-28"],
+    ["PD-106955", "Code Review", "[Partner Portal] Composition API etapa 6: fechamento", "2026-12-28"],
     ["PD-106954", "Code Review", "[Partner Portal] Composition API etapa 5: assistente de integrações", "2026-12-28"],
     ["PD-106926", "In Development", "[Partner Portal] Telas para Composition API em TypeScript", "2026-12-28"],
     ["PD-106805", "Tarefas pendentes", "[iPaaS Front] Mostrar o foco do teclado nos botões do partner-portal", "2026-12-23"],
     ["PD-106804", "Tarefas pendentes", "[iPaaS Front] Tornar explícitas as regras de segurança e contrato do BFF", "2026-12-23"],
     ["PD-106440", "Code Review", "[GraphQL Gateway] Etapa 6: majors pequenas de produção", "2026-12-18"],
-    ["PD-106439", "Code Review", "[GraphQL Gateway] Etapa 5: majors de devDependencies (fora da imagem)", "2026-12-18"],
     ["PD-106435", "Tarefas pendentes", "graphql-gateway: atualização de dependências e correção de vulnerabilidades", "2026-12-18"],
     ["PF-95164", "Code Review", "[Login API] Limitar tentativas nos endpoints sem login e mascarar o e-mail no reset de senha", "2026-12-16"],
     ["PD-106319", "Tarefas pendentes", "[Partner Portal] Atualizar dependências e corrigir vulnerabilidades", "2026-12-16"],
