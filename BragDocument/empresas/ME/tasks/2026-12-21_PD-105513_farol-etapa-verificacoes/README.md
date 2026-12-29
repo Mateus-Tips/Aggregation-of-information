@@ -18,7 +18,7 @@ O Farol de Integração ganhou o passo 3, onde o parceiro confere a API key do M
 O Farol parava no passo 2 ([PD-105512](../2026-12-16_PD-105512_farol-etapa-erp-documentos/README.md)). Faltava checar o que pode travar a integração antes do kick-off.
 
 ## Por que
-Continua o quadro do Farol. Nada bloqueia o avanço: o que faltar vira pendência no diagnóstico (passo 4, [PD-105514](https://me.pro.mercadoe.rocks/pd-105514)).
+Continua o quadro do Farol. Nada bloqueia o avanço: o que faltar vira pendência no diagnóstico (passo 4, [PD-105514](../2026-12-29_PD-105514_farol-etapa-diagnostico-plano-partner-portal/README.md)).
 
 ## Como
 - **BFF:** rota `GET /api/integrations/document-types/:id/contract`, que repassa o `/v1/document-types/{id}/contract` do Hub (`requiredPaths`), e `fetchDocumentTypeContract` no service.
