@@ -463,3 +463,5 @@ data,url,projeto,estado,titulo,cards,fonte
 2026-12-28,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/646,partner-ecosystem/partner-portal,merged,ME.PRO PD-106952 - convert the monitoring screens to script setup,PD-106952,brag
 2026-12-28,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/647,partner-ecosystem/partner-portal,merged,ME.PRO PD-106953 - Convert the integration and connector screens to the Composition API,PD-106953,brag
 2026-12-29,https://gitlab.miisy.me/meweb/api/graphql-gateway/-/merge_requests/16,meweb/api/graphql-gateway,merged,ME.PRO PD-106439 - update jest and eslint replace nodemon with node --watch,PD-106439,brag
+2026-12-29,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/648,partner-ecosystem/partner-portal,merged,ME.PRO PD-106954 - Convert the integration wizard to the Composition API,PD-106954,brag
+2026-12-29,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/649,partner-ecosystem/partner-portal,merged,ME.PRO PD-106955 - Convert the lighthouse and refuse the Options API,PD-106955,brag

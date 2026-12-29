@@ -1,9 +1,7 @@
 {
   "atualizado": "2026-12-29",
   "cards": [
-    ["PD-106955", "Code Review", "[Partner Portal] Composition API etapa 6: fechamento", "2026-12-28"],
-    ["PD-106954", "Code Review", "[Partner Portal] Composition API etapa 5: assistente de integrações", "2026-12-28"],
-    ["PD-106926", "In Development", "[Partner Portal] Telas para Composition API em TypeScript", "2026-12-28"],
+    ["PD-106926", "Code Review", "[Partner Portal] Telas para Composition API em TypeScript", "2026-12-28"],
     ["PD-106805", "Tarefas pendentes", "[iPaaS Front] Mostrar o foco do teclado nos botões do partner-portal", "2026-12-23"],
     ["PD-106804", "Tarefas pendentes", "[iPaaS Front] Tornar explícitas as regras de segurança e contrato do BFF", "2026-12-23"],
     ["PD-106440", "Code Review", "[GraphQL Gateway] Etapa 6: majors pequenas de produção", "2026-12-18"],
