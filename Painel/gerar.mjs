@@ -151,6 +151,7 @@ time{flex:none;color:var(--apagado);font-variant-numeric:tabular-nums}
 <p class="quando">MRs lidos às ${agora}. Cards do ME Pro de ${d}/${m}/${a}.</p></div>
 <input id="q" type="search" placeholder="Filtrar por nome, frente ou ID" aria-label="Filtrar cards" oninput="f(this.value)"></header>
 ${afazer.length ? `<div class="afazer"><h2>A fazer</h2><ul>${afazer.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
+<div id="avisos"></div><script src="../../bots/me-sso-hipster/docs/bot/avisos.js"></script>
 <ol class="esteira" aria-label="Quantos cards em cada etapa">
 ${ETAPAS.map((e, n) => `<li style="--c:var(--${e.cor})"><b class="${col[n].length ? '' : 'zero'}">${col[n].length}</b><span>${esc(e.nome)}</span></li>`).join('')}
 </ol><main>
