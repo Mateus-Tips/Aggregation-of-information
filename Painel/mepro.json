@@ -1,15 +1,9 @@
 {
   "atualizado": "2026-12-29",
   "cards": [
-    ["PD-107007", "Code Review", "[SSO Hipster] Corrigir painel de traces do dashboard Grafana", "2026-12-29"],
     ["PD-106805", "Tarefas pendentes", "[iPaaS Front] Mostrar o foco do teclado nos botões do partner-portal", "2026-12-23"],
     ["PD-106804", "Tarefas pendentes", "[iPaaS Front] Tornar explícitas as regras de segurança e contrato do BFF", "2026-12-23"],
-    ["PD-106435", "Tarefas pendentes", "graphql-gateway: atualização de dependências e correção de vulnerabilidades", "2026-12-18"],
     ["PD-106193", "Backlog de Produtos", "[Ecossistemas] Visão de integrações por workflow no iPaaS", "2026-12-14"],
-    ["PD-105797", "Em Andamento", "[Login Hipster] Atualizar dependências e corrigir vulnerabilidades", "2026-12-09"],
-    ["PD-105645", "Tarefas pendentes", "[Plataforma .NET] me-aspnet-extensions: gerar um swagger por versão da API (opt-in)", "2026-12-07"],
-    ["PD-105514", "Code Review", "[Farol Front] Etapa 4: resultado, plano e impressão", "2026-12-04"],
-    ["TASK-49978", "Tarefas pendentes", "Skills pessoais", "2026-10-16"],
-    ["TASK-49234", "Selected for Development", "[Ecossistemas Agentic Loop] Agentic Loop para migração de projetos", "2026-08-20"]
+    ["TASK-49978", "Tarefas pendentes", "Skills pessoais", "2026-10-16"]
   ]
 }

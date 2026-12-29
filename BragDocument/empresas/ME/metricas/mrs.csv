@@ -468,3 +468,4 @@ data,url,projeto,estado,titulo,cards,fonte
 2026-12-29,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/650,partner-ecosystem/partner-portal,merged,ME.PRO PD-106926 - convert the screens to the composition api,PD-106926,brag
 2026-12-29,https://gitlab.miisy.me/meweb/api/graphql-gateway/-/merge_requests/17,meweb/api/graphql-gateway,merged,ME.PRO PD-106440 - update schema loaders and dotenv,PD-106440,brag
 2026-12-29,https://gitlab.miisy.me/partner-ecosystem/partner-portal/-/merge_requests/623,partner-ecosystem/partner-portal,merged,ME.PRO PD-105514 - diagnosis and work plan step of the integration lighthouse,PD-105514,brag
+2026-12-29,https://gitlab.miisy.me/observability/dashboards/-/merge_requests/196,observability/dashboards,merged,ME.PRO PD-107007 - fix empty and misleading panels in sso partner portal and identity dashboards,PD-107007,brag
