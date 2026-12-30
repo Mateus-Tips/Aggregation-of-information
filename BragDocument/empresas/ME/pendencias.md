@@ -2,6 +2,7 @@
 
 MRs e decisões que ainda não viraram task. Ao registrar ou resolver, apagar a linha.
 
+- [ ] **PD-106194 (integration-hub !387, série `flow.erp` própria para cada ERP da lista):** MR aberto em 2026-12-30 contra develop, sem aprovação, sem threads abertas, sem conflito. Segue o !363 (contadores por tenant), já registrado na [task](tasks/2026-12-22_PD-106194_metricas-flows-por-tenant-integration-hub/README.md). Registrar quando mergear.
 - [ ] **PD-107069 (integration-hub !386, publicar o nome do workflow como métrica):** MR fechado sem merge em 2026-12-30, junto com o helm devops/helm/plataforma/partner-portal !97 (variável `GrpcServices__User`) e o PD-107070 (observability/dashboards !197). Ver se vem MR novo ou se o card foi descartado.
 - [ ] **PD-107070 (observability/dashboards !197, mostrar o nome do workflow no partner portal):** MR (Draft) fechado sem merge em 2026-12-30. Dependia da métrica do PD-107069 (integration-hub !386), que também foi fechada. Ver se vem MR novo.
 - [ ] **Revogação do token npm no Nexus (PF-94718):** os dois MRs (me-login-hipster !179 e partner-portal !597) mergearam em 2026-12-15 e estão na [task](tasks/2026-12-15_PF-94718_token-npm-login-hipster/README.md). A revogação fica com o SRE. Atualizar a task quando acontecer.
